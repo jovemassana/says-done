@@ -1,0 +1,25 @@
+code,name,weight,sheets,minimum,price,supplier
+S01,Plain white,80,500,1000,0.061,Millrace Paper
+S02,Plain white,100,800,500,0.067,Millrace Paper
+S03,Plain white,120,2400,500,0.073,Millrace Paper
+S04,Cream laid,100,1500,500,0.079,
+S05,Cream laid,160,200,200,0.109,
+S06,Gloss,130,4000,500,0.082,
+S07,Gloss,170,800,500,0.109,Millrace Paper
+S08,Gloss,250,2400,500,0.123,
+S09,Gloss,350,120,500,0.183,Fold and Sons
+S10,Silk,130,1000,200,0.085,Fold and Sons
+S11,Silk,170,800,500,0.110,Pulp & Ream
+S12,Silk,300,350,200,0.143,
+S13,Silk,350,800,1000,0.170,
+S14,Kraft,120,800,200,0.069,Fold and Sons
+S15,Kraft,280,500,500,0.147,Millrace Paper
+S16,Recycled,80,2400,1000,0.071,Millrace Paper
+S17,Recycled,120,1000,1000,0.070,Pulp & Ream
+S18,Recycled,300,800,500,0.142,Millrace Paper
+S19,Linen card,300,1500,1000,0.143,
+S20,Cotton card,450,4000,1000,0.205,
+S21,Sticker sheet matt,90,800,500,0.062,Fold and Sons
+S22,Sticker sheet gloss,90,350,500,0.073,Pulp & Ream
+S23,Yellow poster,115,200,500,0.069,Fold and Sons
+S24,Pink poster,115,1000,500,0.087,Fold and Sons

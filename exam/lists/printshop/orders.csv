@@ -1,0 +1,341 @@
+code,customer,product,quantity,paper,price,due,state,note
+J001,C038,posters,50,S11,110.50,2026-02-10,collected,
+J002,C046,flyers,250,S06,22.40,2026-02-09,collected,
+J003,C037,booklets,200,S10,464.90,2026-02-03,collected,
+J004,C032,stickers,200,S22,54.60,2026-02-02,collected,
+J005,C043,posters,100,S06,173.90,2026-02-02,collected,
+J006,C046,letterheads,500,S02,54.20,2026-01-29,collected,customer brings own paper
+J007,C050,booklets,200,S10,522.70,2026-02-06,collected,
+J008,C008,booklets,200,S01,561.40,2026-02-03,collected,colour must match last year's
+J009,C054,booklets,50,S10,150.40,2026-02-09,collected,
+J010,C055,posters,100,S11,178.10,2026-02-07,collected,deliver to back door
+J011,C016,stickers,200,S22,56.90,2026-02-11,collected,
+J012,C041,tickets,200,S12,42.20,2026-02-07,collected,
+J013,C044,menus,20,S12,71.20,2026-02-04,collected,waiting for logo
+J014,C039,tickets,300,S12,63.20,2026-02-10,collected,
+J015,C055,stickers,200,S21,52.90,2026-02-02,collected,
+J016,C010,flyers,2500,S06,173.40,2026-02-16,collected,
+J017,C034,business cards,500,S09,88.70,2026-02-19,collected,colour must match last year's
+J018,C039,booklets,200,S03,475.00,2026-02-19,cancelled,waiting for logo
+J019,C053,stickers,500,S21,113.40,2026-02-09,printing,deliver to back door
+J020,C042,booklets,25,S10,66.60,2026-02-18,collected,
+J021,C029,stickers,500,S22,120.50,2026-02-02,collected,colour must match last year's
+J022,C039,business cards,250,S13,48.60,2026-02-16,collected,colour must match last year's
+J023,C011,flyers,2500,S07,143.80,2026-02-12,collected,
+J024,C015,posters,10,S23,28.30,2026-02-05,collected,waiting for logo
+J025,C014,menus,40,S05,121.30,2026-02-23,collected,rush
+J026,C029,letterheads,500,S16,54.10,2026-02-21,collected,customer brings own paper
+J027,C045,tickets,300,S17,66.50,2026-02-19,collected,"folded, not cut"
+J028,C010,flyers,1000,S07,68.10,2026-02-09,collected,deliver to back door
+J029,C042,business cards,250,S13,40.30,2026-02-16,collected,customer brings own paper
+J030,C038,booklets,50,S01,130.60,2026-02-16,collected,waiting for logo
+J031,C051,stickers,100,S22,32.00,2026-02-09,collected,
+J032,C011,stickers,100,S21,34.40,2026-02-06,collected,waiting for logo
+J033,C023,business cards,500,S13,79.90,2026-02-10,collected,waiting for logo
+J034,C049,menus,60,S12,166.90,2026-02-10,collected,
+J035,C029,flyers,1000,S10,69.80,2026-02-09,collected,
+J036,C032,posters,25,S23,61.50,2026-02-20,collected,
+J037,C042,tickets,200,S05,51.10,2026-02-16,collected,
+J038,C048,booklets,25,S10,74.90,2026-02-10,collected,
+J039,C033,business cards,100,S19,22.60,2026-02-23,collected,
+J040,C022,posters,10,S07,24.30,2026-02-26,collected,rush
+J041,C028,letterheads,250,S04,28.90,2026-02-19,collected,
+J042,C010,booklets,100,S10,258.40,2026-02-16,collected,
+J043,C032,flyers,1000,S06,70.10,2026-02-13,collected,
+J044,C049,flyers,2500,S11,144.50,2026-02-24,collected,
+J045,C012,tickets,100,S05,28.00,2026-02-26,collected,
+J046,C008,posters,100,S07,200.90,2026-02-26,collected,customer brings own paper
+J047,C039,stickers,100,S21,28.10,2026-02-17,collected,
+J048,C048,stickers,100,S21,28.70,2026-02-21,collected,rush
+J049,C020,tickets,300,S12,70.50,2026-03-02,collected,
+J050,C049,booklets,200,S16,530.50,2026-03-02,collected,
+J051,C028,posters,10,S06,24.30,2026-02-14,cancelled,customer brings own paper
+J052,C009,letterheads,500,S02,49.90,2026-03-02,collected,
+J053,C022,stickers,500,S21,129.80,2026-02-16,collected,rush
+J054,C001,business cards,100,S20,22.80,2026-02-25,collected,colour must match last year's
+J055,C022,business cards,250,S19,43.20,2026-02-28,collected,deliver to back door
+J056,C035,business cards,250,S20,46.70,2026-03-02,collected,"folded, not cut"
+J057,C009,posters,100,S24,181.10,2026-02-21,collected,
+J058,C019,stickers,200,S21,58.00,2026-03-02,collected,
+J059,C043,menus,60,S05,178.30,2026-02-16,collected,
+J060,C017,flyers,2500,S06,164.10,2026-02-24,collected,
+J061,C025,booklets,25,S03,66.00,2026-03-05,collected,rush
+J062,C040,menus,60,S05,179.90,2026-02-18,collected,rush
+J063,C022,flyers,2500,S10,155.00,2026-03-02,collected,
+J064,C047,tickets,300,S05,63.00,2026-02-25,printing,
+J065,C045,flyers,1000,S10,70.30,2026-02-28,collected,colour must match last year's
+J066,C012,stickers,100,S21,31.10,2026-03-05,collected,customer brings own paper
+J067,C010,business cards,250,S20,46.00,2026-02-26,collected,
+J068,C031,letterheads,250,S16,34.00,2026-03-04,collected,
+J069,C050,stickers,200,S22,50.40,2026-03-07,collected,
+J070,C044,menus,60,S05,168.00,2026-02-18,collected,"folded, not cut"
+J071,C047,posters,50,S07,109.90,2026-03-07,printing,
+J072,C033,flyers,250,S10,22.20,2026-03-03,collected,
+J073,C003,business cards,100,S20,21.00,2026-03-05,collected,colour must match last year's
+J074,C038,booklets,25,S16,77.20,2026-02-26,ready,
+J075,C005,flyers,500,S17,40.10,2026-02-23,collected,
+J076,C014,posters,10,S07,27.10,2026-02-25,collected,colour must match last year's
+J077,C027,menus,40,S05,126.50,2026-02-25,collected,customer brings own paper
+J078,C022,business cards,250,S15,48.90,2026-02-21,cancelled,customer brings own paper
+J079,C039,menus,20,S12,63.60,2026-03-05,collected,rush
+J080,C009,flyers,2500,S10,162.30,2026-03-05,collected,
+J081,C018,flyers,1000,S11,65.70,2026-03-02,collected,customer brings own paper
+J082,C005,tickets,100,S17,25.90,2026-03-07,collected,deliver to back door
+J083,C030,flyers,1000,S07,70.30,2026-03-05,collected,
+J084,C024,tickets,100,S05,24.40,2026-03-07,collected,
+J085,C008,stickers,100,S21,29.20,2026-02-25,collected,
+J086,C018,flyers,1000,S06,68.90,2026-03-13,collected,
+J087,C043,letterheads,1000,S02,92.80,2026-03-12,collected,colour must match last year's
+J088,C035,flyers,250,S10,22.70,2026-02-26,ready,waiting for logo
+J089,C010,flyers,500,S17,40.10,2026-03-02,collected,
+J090,C030,posters,10,S23,27.80,2026-03-02,collected,colour must match last year's
+J091,C009,letterheads,1000,S16,90.80,2026-02-25,collected,rush
+J092,C007,booklets,200,S03,461.70,2026-03-11,printing,waiting for logo
+J093,C015,menus,40,S12,145.00,2026-02-28,collected,
+J094,C012,flyers,1000,S06,73.40,2026-03-02,cancelled,
+J095,C031,tickets,300,S17,64.30,2026-03-02,collected,customer brings own paper
+J096,C041,booklets,25,S03,68.50,2026-03-11,collected,
+J097,C002,booklets,25,S16,76.80,2026-03-06,collected,
+J098,C027,tickets,200,S05,41.70,2026-02-27,collected,
+J099,C047,business cards,250,S19,47.90,2026-03-10,collected,
+J100,C045,menus,40,S08,136.60,2026-03-11,collected,rush
+J101,C010,business cards,250,S13,44.90,2026-03-04,cancelled,rush
+J102,C019,stickers,500,S22,111.10,2026-03-11,collected,
+J103,C006,letterheads,1000,S02,97.10,2026-03-10,collected,
+J104,C011,letterheads,500,S02,53.20,2026-03-09,collected,
+J105,C013,stickers,100,S21,28.90,2026-03-14,collected,
+J106,C014,posters,10,S06,27.00,2026-03-17,collected,
+J107,C035,booklets,200,S16,529.80,2026-03-20,collected,rush
+J108,C002,menus,40,S08,141.20,2026-03-10,collected,
+J109,C032,letterheads,1000,S02,89.00,2026-03-07,collected,
+J110,C047,flyers,500,S06,43.60,2026-03-12,collected,
+J111,C053,flyers,250,S11,25.50,2026-03-11,collected,rush
+J112,C015,tickets,200,S17,40.50,2026-03-19,collected,
+J113,C029,business cards,100,S09,21.30,2026-03-18,collected,round corners
+J114,C021,business cards,100,S18,23.60,2026-03-04,collected,deliver to back door
+J115,C003,business cards,100,S09,22.30,2026-03-09,cancelled,
+J116,C031,business cards,100,S13,23.20,2026-03-07,printing,rush
+J117,C010,business cards,500,S09,90.00,2026-03-13,collected,colour must match last year's
+J118,C049,menus,40,S12,136.50,2026-03-12,collected,round corners
+J119,C008,stickers,500,S21,113.10,2026-03-23,collected,
+J120,C017,booklets,100,S10,294.80,2026-03-06,ready,waiting for logo
+J121,C048,menus,60,S05,211.80,2026-03-20,collected,
+J122,C053,menus,20,S08,64.70,2026-03-12,ready,customer brings own paper
+J123,C055,booklets,100,S10,234.60,2026-03-19,collected,
+J124,C052,flyers,250,S07,24.50,2026-03-16,collected,colour must match last year's
+J125,C049,tickets,300,S12,59.40,2026-03-12,collected,rush
+J126,C053,letterheads,1000,S04,115.50,2026-03-14,collected,"folded, not cut"
+J127,C048,flyers,250,S10,25.90,2026-03-20,collected,deliver to back door
+J128,C051,letterheads,250,S04,28.70,2026-03-09,collected,customer brings own paper
+J129,C032,stickers,100,S21,31.50,2026-03-14,collected,
+J130,C017,booklets,100,S03,246.40,2026-03-09,collected,
+J131,C055,business cards,100,S20,22.50,2026-03-27,collected,deliver to back door
+J132,C031,menus,40,S12,139.60,2026-03-16,collected,deliver to back door
+J133,C001,letterheads,1000,S16,94.70,2026-03-11,collected,deliver to back door
+J134,C042,booklets,200,S16,447.00,2026-03-14,collected,
+J135,C022,flyers,1000,S17,78.40,2026-03-21,collected,rush
+J136,C028,business cards,500,S13,71.30,2026-03-23,collected,rush
+J137,C029,posters,100,S11,183.70,2026-03-26,collected,"folded, not cut"
+J138,C016,stickers,500,S21,122.70,2026-03-21,ready,
+J139,C027,flyers,2500,S17,164.40,2026-03-19,collected,
+J140,C031,tickets,300,S17,69.10,2026-03-24,collected,
+J141,C004,tickets,200,S17,49.60,2026-03-17,collected,customer brings own paper
+J142,C038,business cards,100,S18,22.30,2026-03-30,collected,rush
+J143,C007,menus,60,S08,192.50,2026-03-27,collected,
+J144,C015,business cards,250,S13,43.30,2026-03-14,collected,customer brings own paper
+J145,C052,booklets,50,S10,145.00,2026-03-23,collected,
+J146,C031,posters,50,S23,100.60,2026-04-01,collected,"folded, not cut"
+J147,C049,letterheads,1000,S04,112.10,2026-03-21,ready,
+J148,C035,letterheads,250,S04,33.10,2026-03-16,collected,
+J149,C016,tickets,200,S12,46.50,2026-03-30,collected,
+J150,C003,tickets,200,S12,51.00,2026-03-27,collected,
+J151,C003,tickets,300,S17,65.40,2026-04-02,collected,"folded, not cut"
+J152,C053,flyers,250,S07,24.10,2026-04-03,collected,
+J153,C023,booklets,100,S10,257.50,2026-03-28,collected,
+J154,C012,business cards,500,S20,76.00,2026-03-17,collected,
+J155,C043,letterheads,250,S02,30.10,2026-03-23,collected,deliver to back door
+J156,C008,booklets,200,S10,464.30,2026-03-18,collected,deliver to back door
+J157,C038,posters,100,S11,181.30,2026-04-02,collected,waiting for logo
+J158,C032,posters,100,S24,213.50,2026-03-30,collected,round corners
+J159,C010,menus,40,S08,116.40,2026-03-18,collected,
+J160,C053,letterheads,500,S02,60.20,2026-03-21,collected,
+J161,C026,booklets,100,S01,257.90,2026-04-01,collected,
+J162,C043,booklets,50,S16,146.80,2026-03-21,collected,round corners
+J163,C037,stickers,200,S21,54.50,2026-03-28,collected,round corners
+J164,C005,booklets,50,S01,137.40,2026-03-30,printing,customer brings own paper
+J165,C012,stickers,100,S22,30.30,2026-03-26,collected,
+J166,C006,business cards,250,S19,47.00,2026-03-24,collected,customer brings own paper
+J167,C046,flyers,2500,S07,143.70,2026-03-26,collected,rush
+J168,C041,flyers,2500,S10,179.50,2026-03-21,collected,colour must match last year's
+J169,C053,business cards,100,S18,21.30,2026-03-27,collected,rush
+J170,C027,letterheads,1000,S04,97.90,2026-04-07,collected,
+J171,C008,booklets,200,S10,542.30,2026-03-28,collected,rush
+J172,C017,booklets,50,S03,123.00,2026-04-06,collected,round corners
+J173,C026,posters,100,S24,217.20,2026-03-28,collected,
+J174,C055,tickets,200,S05,44.60,2026-03-26,collected,rush
+J175,C019,posters,10,S11,26.20,2026-03-28,collected,round corners
+J176,C041,posters,10,S24,26.80,2026-04-03,collected,
+J177,C028,tickets,200,S12,41.70,2026-04-10,cancelled,round corners
+J178,C036,tickets,100,S12,25.80,2026-03-30,collected,customer brings own paper
+J179,C040,posters,100,S07,176.60,2026-03-30,printing,colour must match last year's
+J180,C032,menus,40,S05,116.20,2026-03-30,collected,
+J181,C031,tickets,200,S12,45.60,2026-03-31,collected,
+J182,C050,business cards,100,S13,23.20,2026-04-02,cancelled,waiting for logo
+J183,C055,business cards,250,S09,46.30,2026-04-02,collected,
+J184,C015,stickers,500,S22,110.90,2026-04-03,printing,round corners
+J185,C031,letterheads,250,S02,33.70,2026-04-06,collected,
+J186,C026,tickets,300,S05,62.80,2026-04-08,cancelled,
+J187,C036,posters,50,S23,108.60,2026-04-13,cancelled,waiting for logo
+J188,C022,stickers,200,S21,60.50,2026-04-10,proof sent,
+J189,C010,booklets,25,S01,77.20,2026-03-30,collected,
+J190,C020,tickets,200,S05,44.00,2026-04-14,new,
+J191,C052,booklets,25,S10,73.30,2026-04-10,ready,
+J192,C006,posters,25,S24,52.10,2026-04-01,collected,deliver to back door
+J193,C035,posters,10,S07,27.20,2026-04-15,new,
+J194,C045,tickets,100,S17,24.60,2026-04-16,cancelled,
+J195,C049,tickets,100,S12,25.50,2026-04-06,collected,
+J196,C042,posters,10,S06,25.40,2026-04-10,new,
+J197,C037,booklets,100,S10,265.10,2026-03-31,collected,deliver to back door
+J198,C009,menus,60,S12,176.10,2026-04-03,ready,
+J199,C031,flyers,1000,S17,67.40,2026-04-10,printing,customer brings own paper
+J200,C046,booklets,100,S10,279.10,2026-04-06,cancelled,"folded, not cut"
+J201,C009,menus,20,S05,73.30,2026-04-08,collected,deliver to back door
+J202,C041,tickets,100,S12,25.50,2026-04-08,collected,
+J203,C006,booklets,200,S10,515.50,2026-04-04,collected,
+J204,C013,flyers,250,S06,24.40,2026-04-02,collected,
+J205,C005,letterheads,500,S16,57.10,2026-04-06,collected,"folded, not cut"
+J206,C002,menus,40,S05,130.10,2026-04-20,cancelled,deliver to back door
+J207,C033,stickers,200,S21,49.30,2026-04-03,collected,customer brings own paper
+J208,C040,business cards,100,S20,24.40,2026-04-13,proof sent,waiting for logo
+J209,C023,flyers,2500,S11,146.90,2026-04-21,printing,
+J210,C043,tickets,200,S05,44.00,2026-04-07,collected,
+J211,C038,tickets,200,S12,47.70,2026-04-15,ready,colour must match last year's
+J212,C046,menus,60,S08,206.80,2026-04-11,new,deliver to back door
+J213,C013,menus,20,S12,60.90,2026-04-13,new,
+J214,C003,tickets,200,S05,40.60,2026-04-20,printing,rush
+J215,C033,flyers,500,S06,35.70,2026-04-08,collected,
+J216,C026,business cards,100,S13,22.10,2026-04-08,collected,
+J217,C018,menus,60,S08,175.80,2026-04-22,printing,
+J218,C050,menus,20,S12,63.00,2026-04-16,printing,rush
+J219,C007,booklets,200,S16,556.70,2026-04-16,new,
+J220,C049,posters,10,S23,28.70,2026-04-24,new,colour must match last year's
+J221,C050,flyers,250,S11,25.00,2026-04-22,printing,rush
+J222,C043,booklets,100,S03,236.00,2026-04-16,new,
+J223,C023,stickers,500,S21,107.50,2026-04-22,ready,round corners
+J224,C019,letterheads,500,S16,57.20,2026-04-09,collected,
+J225,C031,business cards,100,S20,23.00,2026-04-18,new,
+J226,C035,business cards,100,S13,21.10,2026-04-14,ready,
+J227,C052,tickets,100,S12,25.50,2026-04-16,new,
+J228,C040,posters,10,S23,24.30,2026-04-17,cancelled,
+J229,C020,posters,25,S11,49.50,2026-04-18,new,round corners
+J230,C030,tickets,300,S12,71.50,2026-04-21,new,
+J231,C035,posters,100,S07,171.80,2026-04-28,printing,rush
+J232,C055,letterheads,1000,S04,109.70,2026-04-15,proof sent,
+J233,C031,business cards,100,S18,24.70,2026-04-25,ready,
+J234,C030,stickers,500,S22,128.30,2026-04-24,printing,
+J235,C041,business cards,250,S20,43.50,2026-04-13,new,
+J236,C045,tickets,100,S05,24.40,2026-04-14,printing,
+J237,C006,menus,20,S05,72.60,2026-04-15,proof sent,customer brings own paper
+J238,C046,booklets,25,S01,78.90,2026-04-15,ready,
+J239,C055,booklets,200,S16,523.90,2026-04-22,new,waiting for logo
+J240,C012,business cards,100,S20,,2026-04-23,new,customer brings own paper
+J241,C035,tickets,200,S05,47.30,2026-04-21,proof sent,colour must match last year's
+J242,C051,posters,10,S06,25.50,2026-05-01,proof sent,
+J243,C032,booklets,25,S10,67.10,2026-04-20,printing,
+J244,C001,posters,50,S11,108.80,2026-04-21,proof sent,
+J245,C005,tickets,300,S05,72.80,2026-04-29,proof sent,round corners
+J246,C020,posters,100,S06,187.50,2026-05-04,new,
+J247,C006,flyers,1000,S06,70.40,2026-04-21,printing,
+J248,C039,posters,50,S11,94.00,2026-05-02,ready,deliver to back door
+J249,C011,flyers,1000,S10,65.30,2026-04-18,new,
+J250,C051,booklets,50,S10,125.10,2026-04-28,new,
+J251,C028,posters,100,S24,210.10,2026-05-02,ready,round corners
+J252,C032,stickers,500,S22,116.20,2026-04-21,printing,round corners
+J253,C017,posters,100,S07,173.30,2026-04-22,new,customer brings own paper
+J254,C035,posters,50,S06,112.20,2026-04-20,new,colour must match last year's
+J255,C050,flyers,500,S11,39.80,2026-04-22,new,
+J256,C042,posters,25,S11,49.70,2026-04-18,proof sent,rush
+J257,C027,letterheads,1000,S04,91.00,2026-05-04,printing,deliver to back door
+J258,C013,menus,20,S08,70.20,2026-05-07,ready,round corners
+J259,C014,posters,25,S24,56.50,2026-04-27,proof sent,round corners
+J260,C032,letterheads,250,S04,28.50,2026-04-22,proof sent,rush
+J261,C008,flyers,2500,S06,163.30,2026-04-21,new,round corners
+J262,C037,menus,40,S08,140.40,2026-04-23,cancelled,round corners
+J263,C006,booklets,100,S10,278.50,2026-05-09,new,colour must match last year's
+J264,C020,booklets,25,S16,71.30,2026-04-29,proof sent,waiting for logo
+J265,C041,menus,40,S08,146.30,2026-04-27,printing,round corners
+J266,C001,booklets,100,S10,246.50,2026-04-25,new,
+J267,C003,stickers,100,S21,31.10,2026-04-22,printing,rush
+J268,C049,letterheads,250,S04,30.20,2026-04-30,printing,
+J269,C048,booklets,50,S01,117.50,2026-05-04,ready,
+J270,C014,stickers,200,S21,58.70,2026-05-05,new,
+J271,C050,letterheads,1000,S16,103.30,2026-04-29,new,rush
+J272,C003,menus,60,S12,203.40,2026-05-04,new,waiting for logo
+J273,C028,flyers,2500,S11,154.90,2026-04-24,new,round corners
+J274,C038,stickers,100,S21,,2026-05-06,new,
+J275,C044,flyers,2500,S17,144.70,2026-05-05,new,rush
+J276,C013,flyers,1000,S06,67.10,2026-05-07,cancelled,
+J277,C035,tickets,100,S12,28.50,2026-05-08,proof sent,
+J278,C046,flyers,2500,S10,184.50,2026-05-09,cancelled,
+J279,C025,booklets,25,S03,74.40,2026-05-06,proof sent,
+J280,C015,menus,60,S08,168.60,2026-05-07,proof sent,rush
+J281,C050,flyers,500,S11,35.80,2026-05-12,proof sent,
+J282,C013,posters,100,S23,211.30,2026-05-09,new,
+J283,C029,menus,20,S12,,2026-05-13,new,
+J284,C021,business cards,100,S19,24.30,2026-05-11,proof sent,
+J285,C030,letterheads,1000,S16,93.80,2026-04-29,new,
+J286,C054,stickers,100,S22,31.90,2026-05-16,proof sent,colour must match last year's
+J287,C022,letterheads,500,S02,54.50,2026-05-14,cancelled,"folded, not cut"
+J288,C039,posters,10,S24,29.50,2026-04-29,new,round corners
+J289,C052,posters,10,S06,24.40,2026-05-11,new,rush
+J290,C048,tickets,200,S12,43.90,2026-05-15,new,"folded, not cut"
+J291,C023,business cards,500,S09,80.80,2026-05-08,printing,
+J292,C014,letterheads,250,S04,,2026-05-08,new,
+J293,C051,tickets,200,S17,42.20,2026-05-04,ready,rush
+J294,C040,menus,60,S05,187.70,2026-05-04,cancelled,rush
+J295,C037,tickets,200,S12,47.70,2026-05-08,proof sent,
+J296,C045,posters,25,S24,49.40,2026-05-05,printing,"folded, not cut"
+J297,C017,business cards,100,S20,24.30,2026-05-14,new,
+J298,C014,letterheads,250,S04,32.40,2026-05-19,new,
+J299,C033,letterheads,250,S04,28.80,2026-05-04,proof sent,
+J300,C003,posters,25,S23,53.20,2026-05-12,new,rush
+J301,C048,business cards,250,S20,39.80,2026-05-20,new,round corners
+J302,C054,letterheads,1000,S04,109.50,2026-05-18,proof sent,
+J303,C020,tickets,300,S05,58.40,2026-05-07,printing,round corners
+J304,C034,tickets,200,S17,46.20,2026-05-09,proof sent,waiting for logo
+J305,C050,flyers,2500,S07,143.00,2026-05-05,printing,rush
+J306,C002,booklets,25,S01,63.20,2026-05-11,new,
+J307,C010,menus,40,S12,136.50,2026-05-08,proof sent,
+J308,C053,posters,50,S24,98.50,2026-05-22,ready,
+J309,C001,posters,25,S23,54.20,2026-05-18,new,
+J310,C024,tickets,300,S12,,2026-05-15,new,
+J311,C031,letterheads,250,S02,34.30,2026-05-23,proof sent,waiting for logo
+J312,C022,menus,40,S08,118.00,2026-05-09,cancelled,
+J313,C038,booklets,100,S01,274.90,2026-05-15,printing,
+J314,C050,business cards,250,S09,41.10,2026-05-20,new,rush
+J315,C041,posters,25,S07,50.10,2026-05-08,printing,
+J316,C012,posters,100,S24,184.20,2026-05-15,proof sent,rush
+J317,C047,menus,40,S08,145.60,2026-05-25,proof sent,customer brings own paper
+J318,C012,letterheads,250,S16,34.40,2026-05-20,printing,customer brings own paper
+J319,C051,business cards,100,S18,23.60,2026-05-22,printing,
+J320,C003,tickets,100,S12,25.10,2026-05-15,ready,rush
+J321,C011,tickets,100,S12,25.80,2026-05-18,printing,
+J322,C042,menus,40,S12,115.70,2026-05-16,proof sent,rush
+J323,C002,posters,100,S23,216.00,2026-05-25,ready,colour must match last year's
+J324,C040,flyers,500,S06,39.30,2026-05-18,new,
+J325,C052,tickets,300,S05,57.00,2026-05-15,printing,
+J326,C006,tickets,100,S17,25.00,2026-05-23,printing,
+J327,C039,stickers,500,S22,109.40,2026-05-21,proof sent,round corners
+J328,C006,menus,60,S08,166.10,2026-05-20,proof sent,
+J329,C035,posters,100,S24,184.90,2026-05-20,new,
+J330,C021,letterheads,1000,S04,107.30,2026-05-25,proof sent,"folded, not cut"
+J331,C020,flyers,250,S06,22.80,2026-05-14,new,"folded, not cut"
+J332,C048,letterheads,1000,S04,115.20,2026-05-25,cancelled,
+J333,C042,letterheads,250,S16,,2026-05-30,new,
+J334,C040,posters,10,S07,27.90,2026-05-21,ready,colour must match last year's
+J335,C049,business cards,250,S19,45.80,2026-05-26,cancelled,waiting for logo
+J336,C007,flyers,1000,S17,69.10,2026-05-30,new,deliver to back door
+J337,C040,booklets,100,S01,229.90,2026-05-14,proof sent,
+J338,C021,tickets,200,S05,42.30,2026-05-19,new,round corners
+J339,C033,letterheads,500,S04,61.40,2026-06-01,new,
+J340,C014,booklets,50,S01,149.10,2026-05-18,proof sent,colour must match last year's

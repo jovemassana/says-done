@@ -1,0 +1,73 @@
+code,customer,date,time,optician,kind,status,note
+A001,Nadim Holloway,2026-04-20,10:00,Marcus,eye test,confirmed,parent attending
+A002,Carys Ibbotson,2026-04-20,10:30,Marcus,contact lens check,cancelled,
+A003,Bea Underhay,2026-04-20,11:00,Marcus,children's eye test,confirmed,parent attending
+A004,Yusuf Orpwood,2026-04-20,11:30,Marcus,eye test,booked,
+A005,Quinn Pellham,2026-04-20,14:00,Marcus,contact lens check,confirmed,
+A006,Aidan Mossgrove,2026-04-20,14:30,Marcus,fitting,booked,
+A007,Stellan Birkett,2026-04-20,15:00,Priya,eye test,cancelled,
+A008,Wilf Garside,2026-04-20,15:30,Marcus,eye test,cancelled,running late last time
+A009,Farid Fairbrook,2026-04-21,10:00,Marcus,children's eye test,cancelled,
+A010,Hamish Garside,2026-04-21,10:00,Priya,children's eye test,confirmed,
+A011,Dermot Garside,2026-04-21,10:30,Marcus,fitting,cancelled,needs step free room
+A012,Lorcan Birkett,2026-04-21,10:30,Priya,eye test,confirmed,
+A013,Quinn Holloway,2026-04-21,11:00,Marcus,fitting,confirmed,
+A014,Hamish Ashcombe,2026-04-21,11:30,Priya,children's eye test,confirmed,parent attending
+A015,Wilf Mossgrove,2026-04-21,13:30,Priya,eye test,confirmed,
+A016,Umar Garside,2026-04-21,14:00,Priya,eye test,cancelled,needs step free room
+A017,Yusuf Wetherall,2026-04-21,14:30,Priya,fitting,booked,
+A018,Alma Garside,2026-04-21,15:00,Marcus,children's eye test,confirmed,
+A019,Carys Ashcombe,2026-04-21,15:00,Priya,fitting,booked,
+A020,Zelda Kettering,2026-04-21,15:30,Priya,eye test,booked,bring old glasses
+A021,Farid Mossgrove,2026-04-21,16:00,Priya,contact lens check,booked,
+A022,Alma Wetherall,2026-04-21,16:30,Marcus,contact lens check,booked,
+A023,Dermot Quarrie,2026-04-21,16:30,Priya,eye test,booked,
+A024,Dina Ellery,2026-04-22,09:00,Marcus,eye test,cancelled,
+A025,Ines Ellery,2026-04-22,09:00,Priya,eye test,booked,
+A026,Kerry Orpwood,2026-04-22,10:00,Priya,eye test,confirmed,
+A027,Clement Ibbotson,2026-04-22,10:30,Marcus,contact lens check,booked,
+A028,Stellan Holloway,2026-04-22,11:00,Priya,eye test,confirmed,
+A029,Mabel Orpwood,2026-04-22,11:30,Marcus,contact lens check,confirmed,
+A030,Lorcan Fairbrook,2026-04-22,13:30,Priya,eye test,cancelled,
+A031,Bea Calloway,2026-04-22,14:00,Priya,contact lens check,confirmed,bring old glasses
+A032,Bruno Pellham,2026-04-22,14:30,Priya,eye test,confirmed,
+A033,Carys Pellham,2026-04-22,15:00,Priya,fitting,booked,
+A034,Clement Calloway,2026-04-22,16:00,Marcus,children's eye test,booked,parent attending
+A035,Vera Thorne,2026-04-22,16:00,Priya,contact lens check,booked,
+A036,Nadim Thorne,2026-04-22,16:30,Marcus,eye test,booked,
+A037,Xenia Calloway,2026-04-23,09:00,Marcus,eye test,confirmed,needs step free room
+A038,Dermot Lanyon,2026-04-23,09:30,Marcus,eye test,booked,parent attending
+A039,Bruno Yardley,2026-04-23,10:00,Priya,contact lens check,booked,
+A040,Tamsin Netherby,2026-04-23,10:30,Marcus,eye test,booked,
+A041,Rhea Lanyon,2026-04-23,11:00,Marcus,fitting,confirmed,
+A042,Elif Rendle,2026-04-23,13:30,Marcus,eye test,confirmed,
+A043,Piers Holloway,2026-04-23,14:00,Marcus,contact lens check,cancelled,
+A044,Umar Calloway,2026-04-23,14:00,Priya,fitting,cancelled,
+A045,Hamish Ashcombe,2026-04-23,14:30,Marcus,eye test,confirmed,
+A046,Orla Thorne,2026-04-23,15:00,Marcus,eye test,booked,
+A047,Dermot Quarrie,2026-04-23,16:00,Priya,contact lens check,cancelled,
+A048,Farid Ellery,2026-04-23,16:30,Marcus,eye test,confirmed,
+A049,Kerry Birkett,2026-04-24,10:00,Priya,fitting,confirmed,running late last time
+A050,Umar Netherby,2026-04-24,10:30,Marcus,contact lens check,confirmed,
+A051,Mabel Netherby,2026-04-24,10:30,Priya,contact lens check,confirmed,
+A052,Aidan Underhay,2026-04-24,11:00,Marcus,eye test,booked,needs step free room
+A053,Dermot Orpwood,2026-04-24,11:00,Priya,fitting,confirmed,
+A054,Carys Holloway,2026-04-24,13:30,Marcus,eye test,booked,
+A055,Mabel Yardley,2026-04-24,14:30,Marcus,fitting,booked,needs step free room
+A056,Umar Underhay,2026-04-24,15:00,Marcus,eye test,confirmed,parent attending
+A057,Orla Vellacott,2026-04-24,15:00,Priya,eye test,booked,bring old glasses
+A058,Vera Thorne,2026-04-24,15:30,Priya,eye test,booked,
+A059,Orla Ellery,2026-04-24,16:00,Marcus,eye test,confirmed,
+A060,Nadim Pellham,2026-04-24,16:30,Priya,fitting,booked,
+A061,Farid Garside,2026-04-25,09:00,Marcus,fitting,confirmed,
+A062,Farid Netherby,2026-04-25,09:00,Priya,eye test,cancelled,running late last time
+A063,Bea Vellacott,2026-04-25,09:30,Marcus,eye test,confirmed,
+A064,Vera Sandiford,2026-04-25,10:00,Marcus,eye test,booked,
+A065,Rhea Birkett,2026-04-25,11:00,Priya,contact lens check,confirmed,
+A066,Bea Jessop,2026-04-25,13:30,Priya,eye test,cancelled,bring old glasses
+A067,Bea Netherby,2026-04-25,15:00,Priya,eye test,cancelled,
+A068,Orla Fairbrook,2026-04-25,15:30,Marcus,eye test,confirmed,needs step free room
+A069,Mabel Vellacott,2026-04-25,15:30,Priya,eye test,booked,
+A070,Vera Jessop,2026-04-25,16:00,Marcus,eye test,confirmed,
+A071,Alma Quarrie,2026-04-25,16:00,Priya,eye test,booked,
+A072,Quinn Ibbotson,2026-04-25,16:30,Priya,contact lens check,booked,

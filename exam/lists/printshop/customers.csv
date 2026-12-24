@@ -1,0 +1,56 @@
+code,name,email,town,discount,account,note
+C001,Magpie Cycles,magpie.cycles@example.org,Stonebeck,0,yes,always wants a proof first
+C002,Saffron Dental,,Harle,0,yes,collects on Fridays
+C003,Umber Vets,umber.vets@example.org,Harle,0,no,always wants a proof first
+C004,Ivory Books,ivory.books@example.org,Eastwick,5,yes,
+C005,Orchard Theatre Club,orchard.theatreclub@example.org,Eastwick,0,no,"invoice to head office, not to the shop"
+C006,Harbour Cycles,harbour.cycles@example.org,Harle,5,no,
+C007,Ember Florist,ember.florist@example.org,Eastwick,,yes,collects on Fridays
+C008,Umber Theatre Club,umber.theatreclub@example.org,Stonebeck,5,no,
+C009,Russet Yoga,russet.yoga@example.org,Harle,15,yes,"ring, never reads mail"
+C010,Pebble Tea Room,pebble.tearoom@example.org,Harle,0,yes,"ring, never reads mail"
+C011,Dapple Cycles,dapple.cycles@example.org,Harle,,no,always wants a proof first
+C012,Umber Joinery,umber.joinery@example.org,Stonebeck,0,yes,"invoice to head office, not to the shop"
+C013,Russet Bakery,russet.bakery@example.org,Marlow Ferry,10,no,pays late
+C014,Ember Bakery,ember.bakery@example.org,Eastwick,5,yes,
+C015,Pebble Dental,pebble.dental@example.org,Harle,,yes,always wants a proof first
+C016,Amber Tea Room,amber.tearoom@example.org,Harle,0,no,pays late
+C017,Yonder Bakery,yonder.bakery@example.org,Marlow Ferry,15,yes,
+C018,Juniper Garage,juniper.garage@example.org,Marlow Ferry,15,no,"invoice to head office, not to the shop"
+C019,Russet Vets,russet.vets@example.org,Marlow Ferry,15,yes,"ring, never reads mail"
+C020,Saffron Bakery,saffron.bakery@example.org,Harle,,yes,always wants a proof first
+C021,Ivory Joinery,ivory.joinery@example.org,Stonebeck,5,yes,always wants a proof first
+C022,Magpie Tea Room,magpie.tearoom@example.org,Harle,15,yes,pays late
+C023,Juniper Vets,juniper.vets@example.org,Harle,5,yes,
+C024,Larkspur Books,larkspur.books@example.org,Harle,5,yes,
+C025,Umber Florist,umber.florist@example.org,Eastwick,0,no,"ring, never reads mail"
+C026,Dapple Vets,dapple.vets@example.org,Eastwick,,yes,
+C027,Saffron Yoga,saffron.yoga@example.org,Marlow Ferry,5,no,always wants a proof first
+C028,Magpie Vets,magpie.vets@example.org,Eastwick,5,yes,collects on Fridays
+C029,Larkspur Florist,larkspur.florist@example.org,Eastwick,5,no,pays late
+C030,Russet Cycles,russet.cycles@example.org,Marlow Ferry,15,yes,
+C031,Harbour Dental,,Marlow Ferry,,yes,
+C032,Willow Florist,willow.florist@example.org,Little Oving,5,no,
+C033,Saffron Primary School,saffron.primaryschool@example.org,Little Oving,,no,pays late
+C034,Nutmeg Yoga,nutmeg.yoga@example.org,Stonebeck,,no,
+C035,Quince Cycles,,Little Oving,,no,always wants a proof first
+C036,Thistle Joinery,thistle.joinery@example.org,Harle,5,yes,always wants a proof first
+C037,Ivory Dental,ivory.dental@example.org,Little Oving,10,yes,
+C038,Harbour Yoga,harbour.yoga@example.org,Harle,5,no,
+C039,Saffron Joinery,saffron.joinery@example.org,Eastwick,15,yes,
+C040,Orchard Yoga,orchard.yoga@example.org,Marlow Ferry,,no,collects on Fridays
+C041,Brindle Florist,brindle.florist@example.org,Stonebeck,5,yes,
+C042,Orchard Dental,orchard.dental@example.org,Stonebeck,,yes,always wants a proof first
+C043,Cobalt Dental,cobalt.dental@example.org,Eastwick,10,yes,pays late
+C044,Russet Tea Room,,Harle,,yes,
+C045,Magpie Florist,magpie.florist@example.org,Little Oving,15,yes,collects on Fridays
+C046,Kettle Florist,kettle.florist@example.org,Marlow Ferry,15,yes,always wants a proof first
+C047,Harbour Vets,harbour.vets@example.org,Eastwick,5,yes,
+C048,Willow Yoga,willow.yoga@example.org,Little Oving,5,no,pays late
+C049,Granite Cycles,granite.cycles@example.org,Little Oving,,yes,
+C050,Kettle Dental,kettle.dental@example.org,Marlow Ferry,,no,"invoice to head office, not to the shop"
+C051,Magpie Bakery,,Eastwick,,yes,
+C052,Granite Bakery,granite.bakery@example.org,Marlow Ferry,0,yes,pays late
+C053,Thistle Yoga,thistle.yoga@example.org,Harle,5,no,collects on Fridays
+C054,Brindle Books,,Little Oving,15,no,collects on Fridays
+C055,Amber Joinery,amber.joinery@example.org,Harle,5,no,pays late

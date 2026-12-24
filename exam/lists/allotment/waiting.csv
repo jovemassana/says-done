@@ -1,0 +1,69 @@
+code,name,joined,site,size,status,email,contacted,note
+W01,Percy Coxon,2023-09-14,Mill Lane,any,waiting,percy.coxon1@example.org,2025-06-23,moving house soon
+W02,Col Coxon,2023-09-15,Mill Lane,quarter,waiting,col.coxon2@example.org,2025-08-08,
+W03,Gwen Fothergill,2023-09-23,Orchard Field,full,waiting,,,
+W04,Ulric Ingleby,2023-10-05,any,any,withdrawn,ulric.ingleby4@example.org,2026-04-27,has own shed
+W05,Walt Ollerton,2023-10-07,Orchard Field,any,waiting,walt.ollerton5@example.org,,
+W06,Ysolde Hollis,2023-11-17,Mill Lane,any,offered,ysolde.hollis6@example.org,2025-06-27,
+W07,Maud Ingleby,2023-11-21,any,any,waiting,maud.ingleby7@example.org,,
+W08,Keziah Rushworth,2023-12-19,Canal Side,any,waiting,keziah.rushworth8@example.org,2025-09-14,
+W09,Verity Threadgold,2023-12-20,Mill Lane,quarter,waiting,verity.threadgold9@example.org,2026-04-07,
+W10,Agnes Rushworth,2024-01-06,Mill Lane,quarter,waiting,agnes.rushworth10@example.org,2025-08-15,
+W11,Anwen Coxon,2024-01-11,Orchard Field,quarter,waiting,anwen.coxon11@example.org,,
+W12,Lionel Pennycook,2024-02-10,any,any,waiting,lionel.pennycook12@example.org,,moving house soon
+W13,Isla Coxon,2024-02-19,Orchard Field,half,waiting,isla.coxon13@example.org,2025-11-18,moving house soon
+W14,Ros Nuttall,2024-02-26,Orchard Field,any,waiting,ros.nuttall14@example.org,,
+W15,Cerys Juniper,2024-02-27,Orchard Field,half,waiting,cerys.juniper15@example.org,2025-11-20,
+W16,Zeb Fothergill,2024-03-20,Orchard Field,half,waiting,zeb.fothergill16@example.org,,has own shed
+W17,Cerys Elmslie,2024-04-13,Orchard Field,half,waiting,cerys.elmslie17@example.org,,
+W18,Ulric Threadgold,2024-04-24,Orchard Field,half,waiting,,2025-11-10,
+W19,Thea Elmslie,2024-04-24,any,any,waiting,thea.elmslie19@example.org,2025-06-22,
+W20,Ottilie Pennycook,2024-05-09,any,half,waiting,ottilie.pennycook20@example.org,,
+W21,Dov Wickens,2024-05-19,Orchard Field,quarter,waiting,,,
+W22,Fergus Kitching,2024-05-21,any,full,waiting,fergus.kitching22@example.org,,
+W23,Ulric Kitching,2024-05-27,any,any,offered,ulric.kitching23@example.org,,
+W24,Lionel Juniper,2024-07-02,Orchard Field,quarter,waiting,lionel.juniper24@example.org,2025-08-11,
+W25,Keziah Greatorex,2024-07-03,any,full,waiting,keziah.greatorex25@example.org,2025-11-06,
+W26,Edith Dewhirst,2024-07-27,Canal Side,any,waiting,edith.dewhirst26@example.org,2025-07-12,prefers phone
+W27,Barnaby Hollis,2024-08-10,Orchard Field,full,withdrawn,barnaby.hollis27@example.org,2025-08-12,
+W28,Silas Fothergill,2024-08-17,any,half,waiting,silas.fothergill28@example.org,2025-12-01,would share a plot
+W29,Fergus Pennycook,2024-09-16,Orchard Field,half,waiting,fergus.pennycook29@example.org,,
+W30,Cerys Coxon,2024-11-15,Orchard Field,quarter,waiting,cerys.coxon30@example.org,2025-11-06,moving house soon
+W31,Maud Mayhew,2024-12-02,any,half,waiting,maud.mayhew31@example.org,,
+W32,Silas Juniper,2024-12-07,any,quarter,waiting,silas.juniper32@example.org,2025-07-07,
+W33,Gwen Ingleby,2024-12-13,Orchard Field,half,waiting,gwen.ingleby33@example.org,2026-05-13,
+W34,Ulric Coxon,2024-12-17,any,any,waiting,ulric.coxon34@example.org,,
+W35,Thea Nuttall,2024-12-18,any,half,waiting,thea.nuttall35@example.org,2025-12-25,
+W36,Dov Pennycook,2025-01-09,Canal Side,half,waiting,,2026-04-30,
+W37,Horace Dewhirst,2025-01-09,any,quarter,waiting,horace.dewhirst37@example.org,2026-04-05,has own shed
+W38,Col Lumsden,2025-01-27,Orchard Field,full,waiting,col.lumsden38@example.org,,
+W39,Keziah Rushworth,2025-02-26,Mill Lane,quarter,waiting,keziah.rushworth39@example.org,,
+W40,Silas Pennycook,2025-03-04,Mill Lane,any,waiting,silas.pennycook40@example.org,2025-08-31,moving house soon
+W41,Walt Brambling,2025-04-28,Orchard Field,quarter,waiting,,2025-10-24,
+W42,Col Mayhew,2025-06-05,any,half,withdrawn,col.mayhew42@example.org,2025-07-13,would share a plot
+W43,Gwen Brambling,2025-07-09,any,any,waiting,gwen.brambling43@example.org,2026-02-18,
+W44,Zeb Nuttall,2025-08-01,Canal Side,half,waiting,zeb.nuttall44@example.org,,moving house soon
+W45,Maud Greatorex,2025-08-15,Orchard Field,half,waiting,maud.greatorex45@example.org,,
+W46,Lionel Rushworth,2025-08-17,Orchard Field,any,waiting,lionel.rushworth46@example.org,2025-09-25,would share a plot
+W47,Isla Coxon,2025-08-24,Canal Side,half,waiting,,,
+W48,Ros Coxon,2025-08-30,any,quarter,waiting,ros.coxon48@example.org,2026-04-21,
+W49,Silas Appleyard,2025-09-04,any,quarter,waiting,,2025-10-18,
+W50,Ottilie Rushworth,2025-09-17,Mill Lane,quarter,waiting,ottilie.rushworth50@example.org,2026-02-05,would share a plot
+W51,Cerys Hollis,2025-10-13,Canal Side,quarter,withdrawn,cerys.hollis51@example.org,,
+W52,Lionel Ingleby,2025-10-17,any,quarter,waiting,,,
+W53,Maud Elmslie,2025-10-21,Canal Side,full,waiting,maud.elmslie53@example.org,2025-12-29,
+W54,Ulric Ollerton,2025-10-28,any,quarter,withdrawn,ulric.ollerton54@example.org,2026-01-05,
+W55,Fergus Dewhirst,2025-11-12,Canal Side,full,waiting,fergus.dewhirst55@example.org,,prefers phone
+W56,Jago Hollis,2025-11-20,any,half,waiting,jago.hollis56@example.org,,
+W57,Anwen Threadgold,2025-11-24,any,half,waiting,anwen.threadgold57@example.org,2026-03-04,
+W58,Lionel Lumsden,2025-12-13,any,full,offered,lionel.lumsden58@example.org,,
+W59,Col Mayhew,2026-01-26,any,full,waiting,col.mayhew59@example.org,2026-04-03,
+W60,Agnes Wickens,2026-01-27,Orchard Field,quarter,waiting,,2026-05-11,
+W61,Cerys Greatorex,2026-02-09,any,half,waiting,cerys.greatorex61@example.org,2026-02-22,
+W62,Zeb Greatorex,2026-02-17,any,full,waiting,zeb.greatorex62@example.org,2026-03-25,would share a plot
+W63,Silas Kitching,2026-02-20,Canal Side,full,waiting,silas.kitching63@example.org,2026-05-12,
+W64,Keziah Fothergill,2026-02-24,Orchard Field,quarter,waiting,keziah.fothergill64@example.org,2026-04-12,
+W65,Isla Wickens,2026-04-13,any,half,offered,isla.wickens65@example.org,2026-05-24,
+W66,Anwen Juniper,2026-04-30,Orchard Field,half,waiting,anwen.juniper66@example.org,2026-05-17,
+W67,Ros Brambling,2026-05-03,any,half,waiting,ros.brambling67@example.org,2026-05-10,
+W68,Percy Juniper,2026-05-11,any,full,waiting,percy.juniper68@example.org,2026-05-11,prefers phone

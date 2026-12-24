@@ -1,0 +1,331 @@
+code,customer,item,lab,status,due,price,paid,note
+R001,Wilf Quarrie,replacement lenses,Northlight,collected,2026-03-23,157.00,157.00,posting preferred
+R002,Piers Fairbrook,replacement lenses,Northlight,collected,2026-02-28,111.00,111.00,
+R003,Elif Dunmore,frame repair,,collected,2026-02-27,27.00,27.00,
+R004,Aidan Calloway,contact lenses 3 month,Clearway,at lab,2026-03-26,89.00,0.00,
+R005,Yusuf Garside,varifocal glasses,Northlight,collected,2026-03-08,365.00,365.00,
+R006,Farid Fairbrook,replacement lenses,Clearway,collected,2026-03-08,134.00,134.00,
+R007,Vera Pellham,frame repair,,collected,2026-02-25,16.00,16.00,
+R008,Wilf Mossgrove,single vision glasses,Clearway,ordered,2026-04-25,118.00,0.00,
+R009,Carys Birkett,replacement lenses,Clearway,collected,2026-03-04,105.00,105.00,
+R010,Xenia Lanyon,contact lenses 3 month,Northlight,cancelled,2026-04-22,75.00,0.00,
+R011,Wilf Garside,varifocal glasses,Northlight,ready,2026-04-05,410.00,20.00,collects on saturdays
+R012,Bea Ellery,reading glasses,Beacon,at lab,2026-04-27,87.00,0.00,
+R013,Dina Thorne,frame repair,,at lab,2026-04-10,28.00,0.00,
+R014,Alma Ashcombe,single vision glasses,Northlight,at lab,2026-03-05,139.00,0.00,
+R015,Alma Lanyon,single vision glasses,Beacon,collected,2026-03-09,179.00,179.00,
+R016,Nadim Quarrie,replacement lenses,Beacon,at lab,2026-04-10,106.00,0.00,posting preferred
+R017,Aidan Fairbrook,replacement lenses,Northlight,ready,2026-04-29,169.00,0.00,asked about second pair
+R018,Bea Orpwood,reading glasses,Beacon,at lab,2026-03-29,87.00,0.00,
+R019,Aidan Fairbrook,single vision glasses,Beacon,at lab,2026-04-12,115.00,57.00,
+R020,Wilf Yardley,reading glasses,Northlight,ready,2026-04-08,78.00,39.00,partner may collect
+R021,Greta Yardley,single vision glasses,Northlight,collected,2026-04-14,174.00,174.00,
+R022,Wilf Quarrie,prescription sunglasses,Northlight,ready,2026-04-19,183.00,0.00,partner may collect
+R023,Orla Quarrie,reading glasses,Northlight,collected,2026-03-10,88.00,88.00,"frame from own stock, scratched arm"
+R024,Piers Wetherall,reading glasses,Beacon,collected,2026-03-30,86.00,86.00,partner may collect
+R025,Nadim Fairbrook,reading glasses,Clearway,ready,2026-03-29,67.00,0.00,collects on saturdays
+R026,Dermot Lanyon,contact lenses 3 month,Beacon,collected,2026-03-12,67.00,67.00,
+R027,Hamish Netherby,prescription sunglasses,Clearway,collected,2026-02-13,168.00,168.00,
+R028,Wilf Underhay,prescription sunglasses,Northlight,collected,2026-04-13,141.00,141.00,
+R029,Nadim Ibbotson,frame repair,,ready,2026-03-24,41.00,41.00,partner may collect
+R030,Rhea Ibbotson,frame repair,,collected,2026-04-07,20.00,20.00,text when ready
+R031,Umar Wetherall,contact lenses 3 month,Northlight,collected,2026-02-27,68.00,68.00,
+R032,Elif Holloway,contact lenses 3 month,Northlight,collected,2026-03-16,77.00,77.00,
+R033,Quinn Netherby,prescription sunglasses,Clearway,cancelled,2026-04-14,143.00,0.00,
+R034,Bruno Lanyon,contact lenses 3 month,Northlight,collected,2026-02-20,71.00,71.00,
+R035,Quinn Thorne,prescription sunglasses,Beacon,collected,2026-03-29,134.00,134.00,
+R036,Carys Jessop,frame repair,,at lab,2026-03-28,25.00,0.00,
+R037,Piers Underhay,frame repair,,collected,2026-02-27,21.00,21.00,
+R038,Bea Ellery,frame repair,,collected,2026-03-18,16.00,16.00,
+R039,Jonah Birkett,replacement lenses,Northlight,collected,2026-03-30,148.00,148.00,
+R040,Carys Quarrie,single vision glasses,Northlight,at lab,2026-04-16,111.00,111.00,partner may collect
+R041,Dermot Mossgrove,varifocal glasses,Northlight,collected,2026-04-22,348.00,348.00,collects on saturdays
+R042,Lorcan Garside,replacement lenses,Clearway,collected,2026-03-17,142.00,142.00,
+R043,Carys Dunmore,contact lenses 3 month,Northlight,at lab,2026-04-09,54.00,0.00,
+R044,Lorcan Underhay,single vision glasses,Clearway,collected,2026-03-14,135.00,135.00,
+R045,Dina Thorne,single vision glasses,Northlight,cancelled,2026-02-14,103.00,0.00,partner may collect
+R046,Elif Underhay,frame repair,,at lab,2026-04-21,21.00,10.00,
+R047,Tamsin Jessop,contact lenses 3 month,Clearway,collected,2026-03-15,49.00,49.00,
+R048,Hamish Dunmore,prescription sunglasses,Northlight,at lab,2026-04-29,133.00,0.00,
+R049,Wilf Rendle,reading glasses,Beacon,collected,2026-04-13,77.00,77.00,
+R050,Ines Mossgrove,reading glasses,Clearway,ready,2026-04-05,56.00,28.00,
+R051,Umar Fairbrook,frame repair,,at lab,2026-04-22,14.00,14.00,
+R052,Lorcan Quarrie,varifocal glasses,Northlight,ready,2026-03-31,408.00,20.00,
+R053,Lorcan Rendle,prescription sunglasses,Northlight,collected,2026-02-24,223.00,223.00,
+R054,Wilf Jessop,single vision glasses,Clearway,collected,2026-02-17,133.00,133.00,
+R055,Dermot Thorne,frame repair,,collected,2026-03-27,37.00,37.00,
+R056,Rhea Ibbotson,frame repair,,ordered,2026-04-28,28.00,28.00,"frame from own stock, scratched arm"
+R057,Lorcan Pellham,reading glasses,Beacon,collected,2026-03-24,71.00,71.00,"frame from own stock, scratched arm"
+R058,Ines Kettering,varifocal glasses,Clearway,collected,2026-03-07,382.00,382.00,collects on saturdays
+R059,Vera Garside,varifocal glasses,Clearway,collected,2026-03-23,374.00,374.00,text when ready
+R060,Kerry Orpwood,replacement lenses,Beacon,collected,2026-02-27,129.00,129.00,collects on saturdays
+R061,Bea Thorne,prescription sunglasses,Northlight,collected,2026-03-09,159.00,159.00,text when ready
+R062,Xenia Yardley,reading glasses,Beacon,collected,2026-03-26,69.00,69.00,
+R063,Greta Quarrie,contact lenses 3 month,Northlight,collected,2026-04-19,67.00,67.00,
+R064,Bea Sandiford,replacement lenses,Northlight,ordered,2026-04-23,146.00,146.00,
+R065,Elif Pellham,prescription sunglasses,Northlight,ready,2026-04-11,155.00,50.00,
+R066,Yusuf Ibbotson,frame repair,,collected,2026-03-10,38.00,38.00,asked about second pair
+R067,Tamsin Netherby,frame repair,,collected,2026-03-12,32.00,32.00,collects on saturdays
+R068,Hamish Birkett,contact lenses 3 month,Northlight,ordered,2026-05-09,78.00,78.00,
+R069,Piers Vellacott,replacement lenses,Beacon,cancelled,2026-02-17,123.00,20.00,collects on saturdays
+R070,Piers Sandiford,single vision glasses,Northlight,at lab,2026-04-22,177.00,88.00,
+R071,Farid Ibbotson,contact lenses 3 month,Clearway,collected,2026-03-06,54.00,54.00,
+R072,Aidan Holloway,replacement lenses,Clearway,collected,2026-03-10,69.00,69.00,
+R073,Orla Fairbrook,single vision glasses,Northlight,collected,2026-02-26,142.00,142.00,
+R074,Ines Rendle,replacement lenses,Beacon,at lab,2026-05-02,104.00,0.00,collects on saturdays
+R075,Orla Ashcombe,contact lenses 3 month,Beacon,collected,2026-03-26,53.00,53.00,asked about second pair
+R076,Mabel Fairbrook,frame repair,,collected,2026-03-18,37.00,37.00,
+R077,Tamsin Quarrie,varifocal glasses,Clearway,at lab,2026-04-14,392.00,0.00,
+R078,Xenia Calloway,reading glasses,Northlight,collected,2026-03-24,80.00,80.00,
+R079,Kerry Yardley,reading glasses,Northlight,collected,2026-02-27,49.00,49.00,
+R080,Bea Quarrie,replacement lenses,Northlight,collected,2026-03-18,183.00,183.00,partner may collect
+R081,Kerry Wetherall,single vision glasses,Clearway,collected,2026-03-15,138.00,138.00,asked about second pair
+R082,Clement Orpwood,prescription sunglasses,Beacon,ready,2026-04-04,243.00,0.00,
+R083,Zelda Yardley,frame repair,,collected,2026-04-16,20.00,20.00,asked about second pair
+R084,Vera Ellery,replacement lenses,Beacon,ordered,2026-04-30,123.00,61.00,
+R085,Piers Garside,reading glasses,Beacon,collected,2026-03-03,54.00,54.00,asked about second pair
+R086,Jonah Lanyon,single vision glasses,Beacon,ready,2026-03-07,166.00,83.00,
+R087,Ines Kettering,varifocal glasses,Clearway,ready,2026-04-27,399.00,20.00,
+R088,Farid Ellery,prescription sunglasses,Clearway,ordered,2026-04-26,199.00,20.00,
+R089,Mabel Dunmore,contact lenses 3 month,Northlight,ready,2026-02-23,59.00,0.00,
+R090,Wilf Ashcombe,contact lenses 3 month,Beacon,cancelled,2026-02-18,72.00,0.00,
+R091,Alma Rendle,reading glasses,Northlight,ready,2026-04-02,87.00,0.00,
+R092,Tamsin Dunmore,replacement lenses,Northlight,collected,2026-03-14,115.00,115.00,"frame from own stock, scratched arm"
+R093,Umar Calloway,reading glasses,Clearway,collected,2026-02-21,61.00,61.00,
+R094,Carys Dunmore,prescription sunglasses,Northlight,collected,2026-03-20,158.00,158.00,
+R095,Dermot Ibbotson,contact lenses 3 month,Northlight,collected,2026-02-23,63.00,63.00,
+R096,Tamsin Birkett,frame repair,,collected,2026-03-21,36.00,36.00,"frame from own stock, scratched arm"
+R097,Clement Garside,varifocal glasses,Northlight,ready,2026-04-08,274.00,0.00,
+R098,Greta Thorne,frame repair,,collected,2026-03-30,30.00,30.00,
+R099,Tamsin Birkett,frame repair,,ordered,2026-04-30,37.00,37.00,
+R100,Nadim Garside,reading glasses,Clearway,collected,2026-02-22,45.00,45.00,
+R101,Dermot Birkett,prescription sunglasses,Northlight,collected,2026-03-17,239.00,239.00,
+R102,Stellan Yardley,prescription sunglasses,Northlight,collected,2026-03-02,176.00,176.00,
+R103,Elif Thorne,contact lenses 3 month,Clearway,collected,2026-03-22,63.00,63.00,
+R104,Mabel Thorne,varifocal glasses,Northlight,collected,2026-03-07,288.00,288.00,
+R105,Orla Orpwood,single vision glasses,Northlight,collected,2026-03-18,132.00,132.00,
+R106,Jonah Fairbrook,contact lenses 3 month,Northlight,ready,2026-02-27,87.00,0.00,posting preferred
+R107,Carys Holloway,varifocal glasses,Clearway,collected,2026-02-16,361.00,361.00,posting preferred
+R108,Hamish Birkett,contact lenses 3 month,Northlight,collected,2026-03-27,59.00,59.00,partner may collect
+R109,Stellan Yardley,replacement lenses,Northlight,at lab,2026-04-12,68.00,34.00,text when ready
+R110,Jonah Underhay,replacement lenses,Clearway,collected,2026-03-02,65.00,65.00,
+R111,Lorcan Underhay,frame repair,,at lab,2026-04-27,34.00,34.00,
+R112,Zelda Ashcombe,single vision glasses,Northlight,at lab,2026-05-06,168.00,84.00,
+R113,Xenia Birkett,reading glasses,Northlight,at lab,2026-04-15,72.00,20.00,
+R114,Yusuf Kettering,frame repair,,collected,2026-04-07,30.00,30.00,
+R115,Rhea Underhay,reading glasses,Clearway,collected,2026-02-27,49.00,49.00,
+R116,Greta Ellery,frame repair,,collected,2026-04-17,34.00,34.00,
+R117,Bea Birkett,replacement lenses,Clearway,at lab,2026-04-16,148.00,74.00,asked about second pair
+R118,Zelda Holloway,varifocal glasses,Northlight,at lab,2026-04-19,262.00,0.00,
+R119,Dina Holloway,single vision glasses,Northlight,at lab,2026-04-18,96.00,96.00,asked about second pair
+R120,Zelda Thorne,varifocal glasses,Beacon,ready,2026-03-22,243.00,50.00,text when ready
+R121,Rhea Sandiford,contact lenses 3 month,Clearway,collected,2026-03-06,52.00,52.00,
+R122,Rhea Sandiford,varifocal glasses,Clearway,ordered,2026-05-01,332.00,0.00,text when ready
+R123,Quinn Underhay,prescription sunglasses,Beacon,collected,2026-04-08,139.00,139.00,
+R124,Lorcan Netherby,reading glasses,Clearway,collected,2026-03-07,45.00,45.00,
+R125,Xenia Lanyon,single vision glasses,Beacon,collected,2026-03-28,159.00,159.00,
+R126,Dina Garside,varifocal glasses,Northlight,cancelled,2026-03-04,326.00,0.00,partner may collect
+R127,Ines Garside,prescription sunglasses,Northlight,collected,2026-03-02,160.00,160.00,
+R128,Tamsin Ibbotson,varifocal glasses,Clearway,collected,2026-03-29,255.00,255.00,
+R129,Bea Rendle,single vision glasses,Clearway,at lab,2026-05-08,140.00,0.00,posting preferred
+R130,Quinn Pellham,contact lenses 3 month,Clearway,ready,2026-04-19,65.00,0.00,posting preferred
+R131,Kerry Vellacott,single vision glasses,Northlight,cancelled,2026-02-22,107.00,20.00,text when ready
+R132,Hamish Wetherall,replacement lenses,Clearway,cancelled,2026-04-17,72.00,0.00,posting preferred
+R133,Aidan Dunmore,prescription sunglasses,Beacon,collected,2026-02-27,212.00,212.00,
+R134,Bea Ellery,single vision glasses,Clearway,at lab,2026-04-16,127.00,0.00,"frame from own stock, scratched arm"
+R135,Quinn Birkett,single vision glasses,Clearway,collected,2026-03-12,151.00,151.00,posting preferred
+R136,Elif Rendle,single vision glasses,Beacon,collected,2026-03-09,179.00,179.00,
+R137,Clement Fairbrook,frame repair,,collected,2026-04-16,27.00,27.00,
+R138,Nadim Pellham,prescription sunglasses,Clearway,ordered,2026-04-28,258.00,50.00,
+R139,Jonah Pellham,single vision glasses,Clearway,collected,2026-02-14,124.00,124.00,asked about second pair
+R140,Xenia Netherby,contact lenses 3 month,Northlight,collected,2026-03-12,61.00,61.00,
+R141,Elif Yardley,frame repair,,collected,2026-02-25,12.00,12.00,
+R142,Carys Ashcombe,single vision glasses,Northlight,cancelled,2026-03-17,148.00,0.00,
+R143,Yusuf Ellery,prescription sunglasses,Clearway,collected,2026-04-15,246.00,246.00,posting preferred
+R144,Umar Lanyon,single vision glasses,Beacon,collected,2026-02-20,169.00,169.00,
+R145,Mabel Birkett,single vision glasses,Beacon,collected,2026-03-01,166.00,166.00,
+R146,Lorcan Ellery,single vision glasses,Clearway,collected,2026-03-17,101.00,101.00,posting preferred
+R147,Yusuf Wetherall,single vision glasses,Northlight,collected,2026-02-13,169.00,169.00,asked about second pair
+R148,Piers Pellham,single vision glasses,Northlight,collected,2026-04-06,121.00,121.00,
+R149,Greta Ashcombe,single vision glasses,Northlight,collected,2026-03-25,165.00,165.00,collects on saturdays
+R150,Kerry Garside,single vision glasses,Northlight,at lab,2026-04-25,109.00,20.00,
+R151,Bea Ashcombe,varifocal glasses,Clearway,at lab,2026-04-14,346.00,0.00,collects on saturdays
+R152,Yusuf Ellery,prescription sunglasses,Beacon,collected,2026-04-18,203.00,203.00,partner may collect
+R153,Clement Jessop,prescription sunglasses,Clearway,ready,2026-04-18,245.00,50.00,
+R154,Nadim Wetherall,varifocal glasses,Northlight,ready,2026-03-06,366.00,0.00,
+R155,Kerry Ellery,varifocal glasses,Northlight,collected,2026-04-06,255.00,255.00,
+R156,Tamsin Vellacott,varifocal glasses,Clearway,cancelled,2026-03-12,306.00,20.00,
+R157,Bea Ibbotson,frame repair,,at lab,2026-04-15,28.00,14.00,
+R158,Stellan Pellham,varifocal glasses,Northlight,collected,2026-03-25,219.00,219.00,
+R159,Lorcan Kettering,contact lenses 3 month,Clearway,collected,2026-02-28,75.00,75.00,text when ready
+R160,Farid Vellacott,frame repair,,ready,2026-04-13,18.00,0.00,
+R161,Kerry Vellacott,varifocal glasses,Clearway,at lab,2026-04-06,315.00,50.00,
+R162,Dermot Kettering,frame repair,,at lab,2026-04-23,31.00,0.00,
+R163,Clement Vellacott,reading glasses,Clearway,collected,2026-02-20,86.00,86.00,partner may collect
+R164,Dina Mossgrove,contact lenses 3 month,Northlight,at lab,2026-03-31,84.00,0.00,
+R165,Clement Mossgrove,varifocal glasses,Northlight,collected,2026-04-19,361.00,361.00,text when ready
+R166,Zelda Dunmore,single vision glasses,Beacon,ordered,2026-04-27,179.00,20.00,
+R167,Wilf Wetherall,contact lenses 3 month,Beacon,collected,2026-03-06,80.00,80.00,
+R168,Zelda Underhay,single vision glasses,Northlight,ready,2026-03-11,132.00,50.00,
+R169,Kerry Ibbotson,frame repair,,collected,2026-03-15,24.00,24.00,asked about second pair
+R170,Xenia Yardley,contact lenses 3 month,Clearway,ready,2026-05-01,85.00,50.00,
+R171,Carys Orpwood,frame repair,,collected,2026-02-11,12.00,12.00,
+R172,Wilf Calloway,contact lenses 3 month,Northlight,collected,2026-04-02,81.00,81.00,
+R173,Lorcan Netherby,varifocal glasses,Clearway,collected,2026-03-15,301.00,301.00,
+R174,Mabel Holloway,varifocal glasses,Beacon,collected,2026-02-16,409.00,409.00,
+R175,Ines Fairbrook,contact lenses 3 month,Clearway,ordered,2026-04-20,69.00,0.00,
+R176,Yusuf Kettering,contact lenses 3 month,Northlight,at lab,2026-04-22,68.00,0.00,
+R177,Nadim Mossgrove,single vision glasses,Clearway,ready,2026-03-13,146.00,146.00,
+R178,Dina Garside,single vision glasses,Clearway,collected,2026-04-22,112.00,112.00,"frame from own stock, scratched arm"
+R179,Greta Underhay,replacement lenses,Beacon,cancelled,2026-02-27,107.00,0.00,
+R180,Ines Netherby,reading glasses,Clearway,cancelled,2026-03-25,72.00,0.00,
+R181,Dina Calloway,frame repair,,collected,2026-03-24,29.00,29.00,
+R182,Yusuf Yardley,prescription sunglasses,Clearway,collected,2026-02-15,148.00,148.00,
+R183,Carys Orpwood,replacement lenses,Beacon,cancelled,2026-03-05,87.00,0.00,text when ready
+R184,Ines Ibbotson,frame repair,,collected,2026-03-24,30.00,30.00,text when ready
+R185,Bruno Ibbotson,prescription sunglasses,Clearway,collected,2026-03-27,195.00,195.00,
+R186,Orla Pellham,single vision glasses,Northlight,at lab,2026-04-12,127.00,127.00,
+R187,Clement Fairbrook,prescription sunglasses,Clearway,at lab,2026-04-20,230.00,50.00,
+R188,Aidan Lanyon,prescription sunglasses,Clearway,ordered,2026-04-18,237.00,118.00,
+R189,Tamsin Vellacott,single vision glasses,Clearway,ready,2026-04-23,158.00,79.00,
+R190,Bruno Orpwood,contact lenses 3 month,Clearway,collected,2026-03-04,61.00,61.00,
+R191,Hamish Ellery,prescription sunglasses,Clearway,at lab,2026-04-13,226.00,0.00,"frame from own stock, scratched arm"
+R192,Rhea Thorne,replacement lenses,Beacon,cancelled,2026-04-28,106.00,0.00,
+R193,Quinn Vellacott,varifocal glasses,Beacon,at lab,2026-04-12,226.00,226.00,
+R194,Farid Calloway,frame repair,,collected,2026-03-07,39.00,39.00,collects on saturdays
+R195,Tamsin Yardley,single vision glasses,Clearway,collected,2026-04-02,100.00,100.00,asked about second pair
+R196,Rhea Birkett,prescription sunglasses,Clearway,collected,2026-04-12,241.00,241.00,
+R197,Tamsin Ashcombe,replacement lenses,Clearway,collected,2026-02-19,88.00,88.00,collects on saturdays
+R198,Zelda Underhay,frame repair,,ready,2026-05-04,14.00,14.00,
+R199,Wilf Dunmore,varifocal glasses,Beacon,collected,2026-02-10,217.00,217.00,
+R200,Yusuf Netherby,contact lenses 3 month,Northlight,collected,2026-02-18,57.00,57.00,
+R201,Piers Underhay,single vision glasses,Clearway,collected,2026-02-22,164.00,164.00,
+R202,Jonah Ibbotson,prescription sunglasses,Clearway,ready,2026-03-16,231.00,0.00,
+R203,Mabel Ibbotson,reading glasses,Northlight,ready,2026-04-25,69.00,50.00,
+R204,Clement Rendle,single vision glasses,Clearway,collected,2026-03-15,155.00,155.00,text when ready
+R205,Hamish Quarrie,replacement lenses,Clearway,collected,2026-03-04,73.00,73.00,
+R206,Piers Quarrie,contact lenses 3 month,Northlight,ready,2026-04-10,56.00,28.00,
+R207,Kerry Yardley,varifocal glasses,Beacon,ready,2026-04-01,368.00,184.00,"frame from own stock, scratched arm"
+R208,Dina Sandiford,frame repair,,ready,2026-03-29,33.00,33.00,
+R209,Carys Yardley,frame repair,,at lab,2026-04-15,42.00,0.00,
+R210,Tamsin Underhay,contact lenses 3 month,Northlight,ordered,2026-04-23,82.00,0.00,asked about second pair
+R211,Nadim Garside,varifocal glasses,Clearway,ready,2026-04-21,347.00,173.00,
+R212,Zelda Holloway,frame repair,,collected,2026-04-02,23.00,23.00,
+R213,Jonah Jessop,single vision glasses,Beacon,collected,2026-02-12,117.00,117.00,
+R214,Zelda Ashcombe,varifocal glasses,Northlight,cancelled,2026-04-29,238.00,20.00,text when ready
+R215,Alma Calloway,varifocal glasses,Clearway,at lab,2026-02-26,342.00,342.00,
+R216,Vera Birkett,reading glasses,Beacon,ready,2026-03-14,45.00,0.00,text when ready
+R217,Zelda Calloway,replacement lenses,Northlight,collected,2026-03-09,62.00,62.00,
+R218,Jonah Lanyon,frame repair,,ordered,2026-04-17,26.00,26.00,asked about second pair
+R219,Wilf Wetherall,contact lenses 3 month,Northlight,collected,2026-03-23,54.00,54.00,
+R220,Elif Ashcombe,contact lenses 3 month,Clearway,collected,2026-03-10,96.00,96.00,
+R221,Tamsin Mossgrove,varifocal glasses,Beacon,collected,2026-04-01,363.00,363.00,
+R222,Kerry Ashcombe,varifocal glasses,Beacon,collected,2026-04-14,312.00,312.00,collects on saturdays
+R223,Alma Ashcombe,prescription sunglasses,Clearway,collected,2026-03-22,258.00,258.00,
+R224,Rhea Rendle,reading glasses,Clearway,collected,2026-03-30,60.00,60.00,
+R225,Hamish Yardley,contact lenses 3 month,Northlight,collected,2026-02-25,94.00,94.00,
+R226,Elif Fairbrook,single vision glasses,Northlight,collected,2026-04-03,160.00,160.00,"frame from own stock, scratched arm"
+R227,Dina Jessop,replacement lenses,Clearway,collected,2026-03-30,125.00,125.00,
+R228,Alma Ashcombe,contact lenses 3 month,Clearway,at lab,2026-04-12,78.00,20.00,text when ready
+R229,Hamish Ellery,contact lenses 3 month,Northlight,collected,2026-03-02,60.00,60.00,asked about second pair
+R230,Dermot Vellacott,prescription sunglasses,Beacon,collected,2026-02-25,203.00,203.00,collects on saturdays
+R231,Orla Rendle,single vision glasses,Northlight,ready,2026-04-18,151.00,151.00,
+R232,Ines Orpwood,varifocal glasses,Beacon,collected,2026-02-26,230.00,230.00,
+R233,Zelda Yardley,reading glasses,Clearway,collected,2026-03-07,54.00,54.00,
+R234,Tamsin Pellham,prescription sunglasses,Northlight,ready,2026-04-20,258.00,20.00,
+R235,Zelda Fairbrook,reading glasses,Clearway,collected,2026-03-08,71.00,71.00,
+R236,Dina Underhay,reading glasses,Northlight,ready,2026-03-04,66.00,50.00,
+R237,Clement Mossgrove,frame repair,,ready,2026-04-02,38.00,0.00,
+R238,Wilf Ashcombe,replacement lenses,Northlight,ready,2026-04-19,81.00,0.00,
+R239,Clement Dunmore,varifocal glasses,Clearway,at lab,2026-04-20,276.00,276.00,
+R240,Wilf Pellham,replacement lenses,Clearway,at lab,2026-04-17,98.00,49.00,asked about second pair
+R241,Jonah Calloway,varifocal glasses,Northlight,at lab,2026-04-30,400.00,20.00,
+R242,Dermot Kettering,varifocal glasses,Northlight,collected,2026-02-24,247.00,247.00,posting preferred
+R243,Elif Wetherall,single vision glasses,Clearway,collected,2026-03-24,165.00,165.00,
+R244,Rhea Sandiford,reading glasses,Northlight,ready,2026-03-04,55.00,50.00,
+R245,Xenia Wetherall,contact lenses 3 month,Northlight,ordered,2026-04-24,49.00,20.00,
+R246,Kerry Birkett,prescription sunglasses,Northlight,collected,2026-04-09,197.00,197.00,
+R247,Lorcan Thorne,frame repair,,collected,2026-03-10,45.00,45.00,text when ready
+R248,Ines Pellham,frame repair,,at lab,2026-04-27,38.00,19.00,
+R249,Piers Jessop,frame repair,,ready,2026-03-15,15.00,15.00,
+R250,Lorcan Ibbotson,frame repair,,collected,2026-03-22,28.00,28.00,
+R251,Dina Calloway,frame repair,,collected,2026-03-30,22.00,22.00,
+R252,Rhea Kettering,prescription sunglasses,Northlight,ready,2026-03-01,211.00,20.00,
+R253,Vera Lanyon,contact lenses 3 month,Northlight,ready,2026-04-28,76.00,20.00,
+R254,Farid Thorne,contact lenses 3 month,Clearway,ready,2026-03-09,77.00,38.00,text when ready
+R255,Clement Dunmore,contact lenses 3 month,Clearway,ready,2026-04-19,72.00,0.00,
+R256,Hamish Holloway,frame repair,,collected,2026-04-12,32.00,32.00,collects on saturdays
+R257,Lorcan Fairbrook,single vision glasses,Clearway,collected,2026-02-23,164.00,164.00,partner may collect
+R258,Dermot Thorne,prescription sunglasses,Northlight,cancelled,2026-03-12,145.00,0.00,
+R259,Lorcan Lanyon,single vision glasses,Clearway,collected,2026-04-15,178.00,178.00,partner may collect
+R260,Farid Birkett,contact lenses 3 month,Northlight,cancelled,2026-02-22,55.00,0.00,asked about second pair
+R261,Yusuf Jessop,reading glasses,Northlight,collected,2026-03-17,82.00,82.00,"frame from own stock, scratched arm"
+R262,Lorcan Wetherall,frame repair,,ordered,2026-04-28,44.00,44.00,
+R263,Stellan Pellham,replacement lenses,Northlight,collected,2026-03-13,114.00,114.00,
+R264,Zelda Birkett,varifocal glasses,Northlight,collected,2026-04-15,274.00,274.00,partner may collect
+R265,Farid Fairbrook,contact lenses 3 month,Northlight,at lab,2026-04-14,76.00,50.00,asked about second pair
+R266,Ines Holloway,prescription sunglasses,Beacon,cancelled,2026-03-18,189.00,0.00,
+R267,Mabel Yardley,frame repair,,at lab,2026-04-13,44.00,0.00,
+R268,Farid Dunmore,replacement lenses,Clearway,ready,2026-04-06,62.00,20.00,collects on saturdays
+R269,Nadim Underhay,replacement lenses,Beacon,ordered,2026-05-05,66.00,0.00,
+R270,Rhea Sandiford,reading glasses,Clearway,collected,2026-04-07,52.00,52.00,
+R271,Dermot Quarrie,single vision glasses,Clearway,ready,2026-03-19,101.00,20.00,
+R272,Bea Quarrie,reading glasses,Northlight,cancelled,2026-02-21,58.00,0.00,text when ready
+R273,Aidan Sandiford,single vision glasses,Beacon,ready,2026-04-07,96.00,48.00,
+R274,Stellan Quarrie,frame repair,,ready,2026-03-05,21.00,0.00,
+R275,Hamish Ashcombe,frame repair,,collected,2026-03-07,14.00,14.00,
+R276,Aidan Ibbotson,reading glasses,Clearway,ready,2026-02-28,61.00,30.00,
+R277,Vera Garside,single vision glasses,Clearway,collected,2026-02-15,116.00,116.00,
+R278,Tamsin Ellery,single vision glasses,Clearway,at lab,2026-04-21,134.00,67.00,collects on saturdays
+R279,Wilf Birkett,reading glasses,Clearway,collected,2026-03-22,67.00,67.00,
+R280,Nadim Calloway,frame repair,,collected,2026-03-21,31.00,31.00,
+R281,Lorcan Jessop,prescription sunglasses,Beacon,ready,2026-04-28,227.00,0.00,
+R282,Bea Fairbrook,reading glasses,Clearway,ready,2026-02-24,61.00,20.00,partner may collect
+R283,Elif Birkett,contact lenses 3 month,Beacon,collected,2026-03-14,91.00,91.00,asked about second pair
+R284,Quinn Ellery,contact lenses 3 month,Northlight,at lab,2026-04-05,49.00,24.00,
+R285,Stellan Garside,replacement lenses,Clearway,ready,2026-04-05,129.00,0.00,
+R286,Rhea Holloway,contact lenses 3 month,Clearway,collected,2026-04-07,54.00,54.00,collects on saturdays
+R287,Ines Ellery,reading glasses,Northlight,cancelled,2026-03-06,69.00,0.00,text when ready
+R288,Hamish Lanyon,reading glasses,Beacon,collected,2026-03-20,57.00,57.00,
+R289,Lorcan Garside,prescription sunglasses,Beacon,collected,2026-03-29,204.00,204.00,asked about second pair
+R290,Farid Wetherall,prescription sunglasses,Northlight,ready,2026-03-23,155.00,20.00,
+R291,Clement Holloway,varifocal glasses,Northlight,collected,2026-03-17,297.00,297.00,"frame from own stock, scratched arm"
+R292,Elif Rendle,contact lenses 3 month,Clearway,at lab,2026-03-28,71.00,20.00,
+R293,Rhea Netherby,single vision glasses,Northlight,collected,2026-02-26,166.00,166.00,
+R294,Wilf Ellery,replacement lenses,Clearway,collected,2026-03-16,73.00,73.00,
+R295,Farid Ellery,varifocal glasses,Clearway,collected,2026-03-07,292.00,292.00,
+R296,Aidan Jessop,prescription sunglasses,Clearway,collected,2026-03-10,200.00,200.00,
+R297,Piers Netherby,prescription sunglasses,Northlight,collected,2026-03-15,200.00,200.00,
+R298,Nadim Holloway,prescription sunglasses,Clearway,ready,2026-04-29,161.00,50.00,asked about second pair
+R299,Yusuf Fairbrook,reading glasses,Beacon,cancelled,2026-03-18,85.00,20.00,
+R300,Nadim Rendle,contact lenses 3 month,Northlight,collected,2026-03-14,82.00,82.00,partner may collect
+R301,Greta Mossgrove,contact lenses 3 month,Clearway,cancelled,2026-03-05,74.00,20.00,
+R302,Umar Yardley,contact lenses 3 month,Northlight,collected,2026-03-04,72.00,72.00,partner may collect
+R303,Yusuf Wetherall,frame repair,,ready,2026-04-12,34.00,34.00,
+R304,Orla Orpwood,contact lenses 3 month,Clearway,cancelled,2026-03-01,49.00,0.00,
+R305,Jonah Yardley,reading glasses,Northlight,ordered,2026-05-01,79.00,20.00,posting preferred
+R306,Piers Ibbotson,reading glasses,Clearway,collected,2026-03-22,75.00,75.00,
+R307,Carys Wetherall,varifocal glasses,Northlight,collected,2026-03-11,406.00,406.00,posting preferred
+R308,Hamish Ellery,contact lenses 3 month,Northlight,collected,2026-02-11,64.00,64.00,asked about second pair
+R309,Piers Holloway,reading glasses,Beacon,collected,2026-02-26,78.00,78.00,
+R310,Vera Ibbotson,contact lenses 3 month,Northlight,ready,2026-05-02,82.00,41.00,
+R311,Greta Ibbotson,replacement lenses,Clearway,ready,2026-03-30,172.00,0.00,
+R312,Elif Netherby,replacement lenses,Beacon,collected,2026-03-20,73.00,73.00,
+R313,Kerry Dunmore,single vision glasses,Northlight,collected,2026-03-13,150.00,150.00,collects on saturdays
+R314,Mabel Underhay,contact lenses 3 month,Beacon,at lab,2026-04-13,64.00,64.00,posting preferred
+R315,Xenia Calloway,contact lenses 3 month,Northlight,collected,2026-03-22,66.00,66.00,
+R316,Piers Calloway,varifocal glasses,Northlight,collected,2026-03-25,310.00,310.00,asked about second pair
+R317,Aidan Orpwood,replacement lenses,Clearway,collected,2026-02-24,61.00,61.00,
+R318,Rhea Mossgrove,frame repair,,collected,2026-03-03,14.00,14.00,
+R319,Tamsin Pellham,frame repair,,at lab,2026-05-02,18.00,18.00,"frame from own stock, scratched arm"
+R320,Lorcan Sandiford,contact lenses 3 month,Clearway,collected,2026-04-14,92.00,92.00,"frame from own stock, scratched arm"
+R321,Bruno Ashcombe,reading glasses,Clearway,collected,2026-04-04,84.00,84.00,asked about second pair
+R322,Dermot Jessop,replacement lenses,Clearway,collected,2026-04-17,84.00,84.00,
+R323,Stellan Fairbrook,prescription sunglasses,Clearway,collected,2026-02-28,217.00,217.00,
+R324,Clement Rendle,contact lenses 3 month,Beacon,collected,2026-02-21,89.00,89.00,
+R325,Zelda Garside,contact lenses 3 month,Clearway,at lab,2026-04-01,93.00,50.00,asked about second pair
+R326,Piers Ibbotson,reading glasses,Northlight,ordered,2026-04-25,54.00,0.00,
+R327,Rhea Jessop,reading glasses,Clearway,at lab,2026-04-24,70.00,0.00,
+R328,Rhea Quarrie,single vision glasses,Clearway,collected,2026-03-13,180.00,180.00,
+R329,Yusuf Garside,reading glasses,Northlight,collected,2026-03-26,53.00,53.00,
+R330,Xenia Kettering,single vision glasses,Northlight,ready,2026-04-28,152.00,0.00,

@@ -1,0 +1,46 @@
+code,customer,tool,start,days,confirmed,note
+B01,Dolores Ruddock,T59,2026-05-12,1,yes,rang twice
+B02,Idris Loxley,T17,2026-05-12,2,yes,
+B03,Marlpit Builders,T04,2026-05-12,7,no,
+B04,Dolores Cresswell,T10,2026-05-13,7,yes,
+B05,Rafe Wainfleet,T45,2026-05-13,7,yes,
+B06,Osric Kirkbride,T12,2026-05-14,1,yes,
+B07,Larkspur Fencing,T55,2026-05-14,1,no,
+B08,Ewan Tebbutt,T29,2026-05-14,1,yes,
+B09,Bramble Roofing,T07,2026-05-14,2,yes,
+B10,Mungo Brockbank,T51,2026-05-14,1,yes,
+B11,Una Uttley,T53,2026-05-14,1,yes,
+B12,Lena Marchbank,T62,2026-05-14,2,no,
+B13,Lena Tebbutt,T17,2026-05-15,7,yes,
+B14,Yannick Oakshott,T24,2026-05-15,3,yes,
+B15,Wren Wainfleet,T40,2026-05-15,2,yes,delivery wanted
+B16,Ewan Fennimore,T19,2026-05-15,5,yes,delivery wanted
+B17,Aaron Tebbutt,T32,2026-05-15,1,yes,
+B18,Copperleaf Gardens,T09,2026-05-16,2,no,rang twice
+B19,Marlpit Builders,T16,2026-05-17,5,no,
+B20,Hattie Brockbank,T30,2026-05-17,5,yes,
+B21,Freya Hazeldine,T06,2026-05-18,7,no,rang twice
+B22,Nia Loxley,T59,2026-05-19,1,no,
+B23,Sunniva Kirkbride,T14,2026-05-20,5,yes,
+B24,Teo Uttley,T61,2026-05-20,7,yes,delivery wanted
+B25,Viktor Ruddock,T64,2026-05-20,7,no,
+B26,Yannick Ainsley,T49,2026-05-20,5,no,
+B27,Una Tebbutt,T35,2026-05-20,3,yes,pays on collection
+B28,Viktor Wainfleet,T31,2026-05-20,7,yes,
+B29,Marlpit Builders,T12,2026-05-21,7,yes,
+B30,Dolores Gorringe,T25,2026-05-21,1,yes,pays on collection
+B31,Zora Cresswell,T04,2026-05-22,1,no,
+B32,Viktor Dovetail,T15,2026-05-22,1,no,delivery wanted
+B33,Freya Eastaugh,T42,2026-05-22,7,yes,
+B34,Kofi Oakshott,T13,2026-05-23,3,yes,
+B35,Dolores Oakshott,T53,2026-05-23,3,yes,
+B36,Cai Inchbald,T55,2026-05-24,3,yes,
+B37,Nia Cresswell,T34,2026-05-25,7,yes,
+B38,Hattie Ainsley,T47,2026-05-25,1,yes,
+B39,Bramble Roofing,T09,2026-05-26,3,yes,
+B40,Viktor Marchbank,T04,2026-05-26,3,yes,
+B41,Jola Priestnall,T41,2026-05-27,2,yes,
+B42,Bramble Roofing,T24,2026-05-28,2,yes,
+B43,Ewan Eastaugh,T11,2026-05-28,2,no,
+B44,Yannick Loxley,T42,2026-05-29,7,yes,rang twice
+B45,Zora Ruddock,T43,2026-05-29,5,yes,

@@ -1,0 +1,79 @@
+code,name,voice,email,joined,state,rate,note
+M01,Ursel Crowhurst,tenor,ursel.crowhurst@example.org,2023-10-07,active,full,
+M02,Leopold Goldspink,soprano,leopold.goldspink@example.org,2018-02-06,paused,full,plays piano
+M03,Piers Larkham,alto,piers.larkham@example.org,2015-02-17,active,full,
+M04,Isolde Underhay,soprano,isolde.underhay@example.org,2021-08-28,active,full,plays piano
+M05,Yvo Underhay,alto,yvo.underhay@example.org,2010-12-30,paused,reduced,"drives, can take two"
+M06,Maren Underhay,soprano,maren.underhay@example.org,2013-09-30,active,full,helps with chairs
+M07,Isolde Dovedale,alto,isolde.dovedale@example.org,2017-07-07,active,reduced,"sits near the door, please"
+M08,Winifred Kingsley,soprano,winifred.kingsley@example.org,2014-08-25,left,full,
+M09,Aveline Applegarth,soprano,aveline.applegarth@example.org,2023-01-13,active,full,can't do Tuesdays
+M10,Hamish Mossop,soprano,hamish.mossop@example.org,2016-06-25,active,full,
+M11,Maren Eastlake,bass,maren.eastlake@example.org,2012-10-15,active,full,plays piano
+M12,Yvo Overbury,soprano,,2019-06-25,active,reduced,
+M13,Jasper Farthing,soprano,jasper.farthing@example.org,2015-07-15,active,reduced,
+M14,Katrin Tidewell,soprano,katrin.tidewell@example.org,2019-03-09,active,full,plays piano
+M15,Gudrun Tidewell,tenor,gudrun.tidewell@example.org,2019-09-22,active,full,"sits near the door, please"
+M16,Dunstan Overbury,alto,dunstan.overbury@example.org,2011-05-01,active,full,needs large print
+M17,Isolde Ironside,bass,isolde.ironside@example.org,2017-03-16,paused,full,
+M18,Piers Ironside,soprano,piers.ironside@example.org,2024-08-22,active,reduced,helps with chairs
+M19,Clemence Eastlake,tenor,clemence.eastlake@example.org,2022-04-23,active,full,helps with chairs
+M20,Jasper Applegarth,alto,jasper.applegarth@example.org,2020-06-09,active,reduced,
+M21,Winifred Overbury,tenor,winifred.overbury@example.org,2020-08-23,active,full,helps with chairs
+M22,Ursel Ironside,soprano,ursel.ironside@example.org,2017-04-14,active,full,"drives, can take two"
+M23,Jasper Ridgewell,soprano,jasper.ridgewell@example.org,2020-03-28,active,full,needs large print
+M24,Ursel Mossop,soprano,,2018-05-17,active,full,helps with chairs
+M25,Norbert Dovedale,tenor,norbert.dovedale@example.org,2017-06-01,active,reduced,
+M26,Katrin Nightingale,bass,katrin.nightingale@example.org,2010-09-02,active,full,"drives, can take two"
+M27,Yvo Farthing,alto,yvo.farthing@example.org,2010-11-04,active,full,"drives, can take two"
+M28,Dunstan Underhay,soprano,dunstan.underhay@example.org,2022-02-20,active,reduced,plays piano
+M29,Bertil Applegarth,tenor,bertil.applegarth@example.org,2016-05-16,left,full,
+M30,Jasper Larkham,bass,jasper.larkham@example.org,2024-05-03,paused,full,
+M31,Hamish Farthing,soprano,hamish.farthing@example.org,2011-03-06,active,reduced,
+M32,Valentin Goldspink,soprano,valentin.goldspink@example.org,2023-12-09,paused,full,
+M33,Jasper Swanborough,soprano,jasper.swanborough@example.org,2022-06-30,paused,full,needs large print
+M34,Clemence Ironside,soprano,clemence.ironside@example.org,2017-10-20,paused,full,
+M35,Ursel Eastlake,soprano,ursel.eastlake@example.org,2022-08-20,active,full,can't do Tuesdays
+M36,Dunstan Eastlake,bass,dunstan.eastlake@example.org,2014-01-19,active,full,"sits near the door, please"
+M37,Dunstan Swanborough,tenor,dunstan.swanborough@example.org,2017-07-08,active,reduced,"drives, can take two"
+M38,Hamish Dovedale,alto,hamish.dovedale@example.org,2019-03-21,left,reduced,
+M39,Hamish Tidewell,alto,hamish.tidewell@example.org,2022-09-12,active,full,
+M40,Valentin Farthing,bass,valentin.farthing@example.org,2009-05-30,active,full,can't do Tuesdays
+M41,Yvo Hollowell,soprano,yvo.hollowell@example.org,2013-01-14,active,full,needs large print
+M42,Piers Applegarth,soprano,piers.applegarth@example.org,2018-03-04,left,reduced,can't do Tuesdays
+M43,Dunstan Ironside,alto,dunstan.ironside@example.org,2009-06-26,left,full,helps with chairs
+M44,Ottilie Farthing,soprano,ottilie.farthing@example.org,2016-04-30,active,reduced,
+M45,Elspeth Farthing,alto,,2011-05-13,active,full,"drives, can take two"
+M46,Dunstan Kingsley,soprano,dunstan.kingsley@example.org,2013-10-08,active,reduced,
+M47,Ottilie Overbury,soprano,ottilie.overbury@example.org,2023-04-30,active,reduced,
+M48,Norbert Larkham,soprano,norbert.larkham@example.org,2024-09-12,active,full,
+M49,Florian Hollowell,bass,florian.hollowell@example.org,2012-06-30,active,reduced,
+M50,Jasper Blackmere,tenor,jasper.blackmere@example.org,2017-06-09,active,full,"sits near the door, please"
+M51,Florian Underhay,bass,florian.underhay@example.org,2018-12-23,active,free,plays piano
+M52,Florian Whitlock,alto,florian.whitlock@example.org,2014-05-27,active,reduced,"drives, can take two"
+M53,Sigrid Larkham,bass,sigrid.larkham@example.org,2015-01-14,active,full,
+M54,Ottilie Swanborough,alto,ottilie.swanborough@example.org,2017-11-11,paused,full,
+M55,Winifred Tidewell,soprano,winifred.tidewell@example.org,2015-03-19,active,full,
+M56,Gudrun Ironside,tenor,gudrun.ironside@example.org,2014-12-25,left,reduced,
+M57,Gudrun Whitlock,soprano,gudrun.whitlock@example.org,2016-10-12,active,full,
+M58,Dunstan Mossop,bass,dunstan.mossop@example.org,2018-03-17,active,full,
+M59,Florian Goldspink,alto,florian.goldspink@example.org,2020-06-21,paused,reduced,can't do Tuesdays
+M60,Clemence Swanborough,tenor,clemence.swanborough@example.org,2015-04-27,active,full,
+M61,Rosalind Blackmere,alto,rosalind.blackmere@example.org,2023-07-21,active,reduced,
+M62,Piers Ironside,bass,piers.ironside2@example.org,2017-05-26,active,free,helps with chairs
+M63,Tobias Ridgewell,tenor,,2022-08-05,active,full,"sits near the door, please"
+M64,Elspeth Plumtree,alto,elspeth.plumtree@example.org,2014-04-25,active,full,
+M65,Ursel Underhay,bass,ursel.underhay@example.org,2012-09-09,active,reduced,"drives, can take two"
+M66,Florian Eastlake,alto,florian.eastlake@example.org,2022-12-28,active,reduced,needs large print
+M67,Tobias Swanborough,soprano,tobias.swanborough@example.org,2021-12-07,left,free,
+M68,Xenia Ironside,soprano,,2024-06-15,left,reduced,
+M69,Winifred Farthing,tenor,winifred.farthing@example.org,2019-08-27,active,reduced,helps with chairs
+M70,Ursel Farthing,bass,ursel.farthing@example.org,2020-12-23,active,reduced,"sits near the door, please"
+M71,Dunstan Farthing,soprano,dunstan.farthing@example.org,2018-06-21,active,full,"sits near the door, please"
+M72,Xenia Crowhurst,alto,,2016-03-19,active,full,
+M73,Xenia Ridgewell,alto,xenia.ridgewell@example.org,2018-01-30,active,full,can't do Tuesdays
+M74,Dunstan Larkham,alto,dunstan.larkham@example.org,2014-04-03,active,reduced,
+M75,Jasper Nightingale,soprano,jasper.nightingale@example.org,2021-06-19,active,reduced,"drives, can take two"
+M76,Aveline Overbury,bass,aveline.overbury@example.org,2021-04-03,active,full,"drives, can take two"
+M77,Isolde Nightingale,alto,isolde.nightingale@example.org,2011-08-20,active,full,"drives, can take two"
+M78,Leopold Farthing,tenor,leopold.farthing@example.org,2021-05-30,active,full,

@@ -1,0 +1,65 @@
+code,zone,kind,size,power,price,state,note
+P01,river,tent,70,no,18.00,open,
+P02,river,tent,60,no,21.00,open,
+P03,river,tent,60,no,18.00,open,view of the water
+P04,river,tent,90,no,19.50,open,"slopes a bit, not for big tents"
+P05,river,tent,60,no,21.00,open,view of the water
+P06,river,tent,80,no,18.00,open,shade all day
+P07,river,tent,90,yes,21.00,open,
+P08,river,tent,100,yes,18.00,open,
+P09,river,tent,100,no,18.00,open,"near the road, noisy"
+P10,river,tent,100,yes,22.00,closed,shade all day
+P11,river,tent,110,no,21.00,closed,shade all day
+P12,river,tent,60,yes,19.50,open,tap leaks
+P13,river,tent,70,no,18.00,open,
+P14,river,tent,90,no,19.50,open,view of the water
+P15,orchard,caravan,80,yes,30.00,open,
+P16,orchard,caravan,90,yes,27.00,open,tap leaks
+P17,orchard,caravan,110,yes,27.00,open,
+P18,orchard,caravan,80,yes,27.00,closed,"near the road, noisy"
+P19,orchard,caravan,90,yes,28.50,open,"slopes a bit, not for big tents"
+P20,orchard,caravan,70,yes,27.00,open,shade all day
+P21,orchard,caravan,110,yes,31.00,open,
+P22,orchard,caravan,100,yes,30.00,closed,shade all day
+P23,orchard,caravan,110,yes,30.00,open,shade all day
+P24,orchard,caravan,60,yes,27.00,open,"near the road, noisy"
+P25,orchard,caravan,70,yes,28.50,open,
+P26,orchard,caravan,70,yes,31.00,open,next to the toilets
+P27,orchard,caravan,60,yes,27.00,open,tap leaks
+P28,orchard,caravan,90,yes,27.00,open,tap leaks
+P29,orchard,caravan,60,yes,27.00,open,
+P30,orchard,caravan,80,yes,27.00,open,shade all day
+P31,meadow,camper,70,yes,28.00,open,next to the toilets
+P32,meadow,camper,110,yes,28.00,closed,
+P33,meadow,camper,80,no,25.00,open,shade all day
+P34,meadow,camper,70,yes,25.00,open,
+P35,meadow,camper,80,yes,26.50,open,view of the water
+P36,meadow,camper,100,yes,25.00,open,
+P37,meadow,camper,60,no,26.50,open,
+P38,meadow,camper,90,yes,25.00,open,
+P39,meadow,camper,60,no,25.00,open,"near the road, noisy"
+P40,meadow,camper,60,yes,25.00,open,next to the toilets
+P41,meadow,camper,80,yes,25.00,open,tap leaks
+P42,meadow,camper,80,yes,25.00,open,shade all day
+P43,meadow,camper,70,yes,25.00,open,"near the road, noisy"
+P44,meadow,camper,70,no,28.00,open,
+P45,meadow,camper,90,yes,25.00,open,next to the toilets
+P46,meadow,camper,100,yes,29.00,open,
+P47,hill,tent,60,no,19.50,open,shade all day
+P48,hill,tent,60,no,19.50,closed,"slopes a bit, not for big tents"
+P49,hill,tent,100,no,22.00,open,"near the road, noisy"
+P50,hill,tent,70,no,19.50,open,"slopes a bit, not for big tents"
+P51,hill,tent,60,yes,18.00,open,
+P52,hill,tent,100,yes,18.00,open,"slopes a bit, not for big tents"
+P53,hill,tent,100,no,21.00,open,tap leaks
+P54,hill,tent,80,no,22.00,open,
+P55,hill,tent,70,no,18.00,open,
+P56,hill,tent,90,no,18.00,open,"slopes a bit, not for big tents"
+P57,lakeside,bungalow,45,yes,75.50,open,"near the road, noisy"
+P58,lakeside,bungalow,45,yes,78.00,closed,
+P59,lakeside,bungalow,45,yes,75.50,open,
+P60,lakeside,bungalow,45,yes,74.00,open,
+P61,lakeside,bungalow,45,yes,74.00,closed,shade all day
+P62,lakeside,bungalow,45,yes,77.00,open,tap leaks
+P63,lakeside,bungalow,45,yes,77.00,open,
+P64,lakeside,bungalow,45,yes,75.50,open,view of the water

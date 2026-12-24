@@ -1,0 +1,65 @@
+code,name,group,dayrate,condition,serviced
+T01,concrete mixer no 1,site,22.00,needs repair,2026-04-26
+T02,concrete mixer no 2,site,22.00,good,2026-01-12
+T03,concrete mixer no 3,site,22.00,good,2026-01-09
+T04,plate compactor no 1,site,34.00,good,2026-04-06
+T05,plate compactor no 2,site,34.00,needs repair,2025-10-16
+T06,plate compactor no 3,site,34.00,good,2025-11-13
+T07,plate compactor no 4,site,34.00,fair,2025-10-30
+T08,breaker hammer no 1,power,29.00,good,2026-01-16
+T09,breaker hammer no 2,power,29.00,good,2025-12-11
+T10,breaker hammer no 3,power,29.00,good,2025-10-12
+T11,breaker hammer no 4,power,29.00,good,2026-03-18
+T12,hammer drill no 1,power,16.00,good,2025-07-20
+T13,hammer drill no 2,power,16.00,good,2025-11-19
+T14,hammer drill no 3,power,16.00,needs repair,2025-08-22
+T15,hammer drill no 4,power,16.00,good,2026-01-15
+T16,hammer drill no 5,power,16.00,good,2026-02-15
+T17,floor sander no 1,decorating,38.00,good,2025-12-29
+T18,floor sander no 2,decorating,38.00,good,2026-04-17
+T19,floor sander no 3,decorating,38.00,good,2025-08-24
+T20,floor sander no 4,decorating,38.00,good,2026-03-28
+T21,floor sander no 5,decorating,38.00,good,2025-09-04
+T22,wallpaper steamer no 1,decorating,12.00,good,2026-02-08
+T23,wallpaper steamer no 2,decorating,12.00,good,2026-01-01
+T24,wallpaper steamer no 3,decorating,12.00,good,2025-09-16
+T25,wallpaper steamer no 4,decorating,12.00,fair,2026-03-28
+T26,wallpaper steamer no 5,decorating,12.00,good,2025-08-06
+T27,hedge trimmer no 1,garden,18.00,good,2026-04-14
+T28,hedge trimmer no 2,garden,18.00,good,2025-11-30
+T29,hedge trimmer no 3,garden,18.00,needs repair,2025-07-25
+T30,rotavator no 1,garden,36.00,good,2026-03-28
+T31,rotavator no 2,garden,36.00,good,2026-03-07
+T32,rotavator no 3,garden,36.00,good,2026-04-28
+T33,rotavator no 4,garden,36.00,needs repair,2026-02-19
+T34,chainsaw no 1,garden,33.00,good,2025-09-05
+T35,chainsaw no 2,garden,33.00,good,
+T36,chainsaw no 3,garden,33.00,good,2025-07-27
+T37,chainsaw no 4,garden,33.00,good,2025-08-27
+T38,pressure washer no 1,cleaning,26.00,good,2025-10-30
+T39,pressure washer no 2,cleaning,26.00,good,2026-03-07
+T40,pressure washer no 3,cleaning,26.00,good,2025-08-02
+T41,pressure washer no 4,cleaning,26.00,good,2026-03-08
+T42,carpet cleaner no 1,cleaning,24.00,fair,2025-11-04
+T43,carpet cleaner no 2,cleaning,24.00,needs repair,2025-08-07
+T44,carpet cleaner no 3,cleaning,24.00,needs repair,
+T45,carpet cleaner no 4,cleaning,24.00,good,2026-03-24
+T46,carpet cleaner no 5,cleaning,24.00,good,2026-04-13
+T47,tower scaffold no 1,access,45.00,good,2026-04-01
+T48,tower scaffold no 2,access,45.00,good,2025-07-04
+T49,tower scaffold no 3,access,45.00,good,
+T50,tower scaffold no 4,access,45.00,needs repair,2025-07-04
+T51,tower scaffold no 5,access,45.00,fair,2025-10-11
+T52,ladder 3 section no 1,access,14.00,good,2025-10-24
+T53,ladder 3 section no 2,access,14.00,needs repair,2026-02-10
+T54,ladder 3 section no 3,access,14.00,good,2026-04-11
+T55,ladder 3 section no 4,access,14.00,good,2025-08-21
+T56,ladder 3 section no 5,access,14.00,good,2026-01-17
+T57,generator 3kva no 1,power,39.00,good,2026-01-10
+T58,generator 3kva no 2,power,39.00,good,2026-03-31
+T59,generator 3kva no 3,power,39.00,good,2026-04-16
+T60,generator 3kva no 4,power,39.00,good,2026-02-09
+T61,dehumidifier no 1,cleaning,15.00,needs repair,2026-01-12
+T62,dehumidifier no 2,cleaning,15.00,fair,2026-01-19
+T63,dehumidifier no 3,cleaning,15.00,good,2025-09-18
+T64,dehumidifier no 4,cleaning,15.00,good,2025-09-09

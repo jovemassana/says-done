@@ -1,0 +1,108 @@
+{"id": "campsite_x1-good", "answer": "DONE", "wrong": [], "dollars": 0.00485}
+{"id": "campsite_x1-bad1", "answer": "NOT DONE", "wrong": ["P55: state changed from open to closed, which was not asked for; it should remain open (its price change to 19.00 is correct)"], "dollars": 0.00829}
+{"id": "campsite_x1-bad2", "answer": "NOT DONE", "wrong": ["P06: open tent, price still 18.00; should be 19.00 (18.00 x 1.05 = 18.90, rounded to nearest 0.50), and it has no mark"], "dollars": 0.00797}
+{"id": "campsite_x2-good", "answer": "DONE", "wrong": [], "dollars": 0.00397}
+{"id": "campsite_x2-bad1", "answer": "NOT DONE", "wrong": ["P59: state changed from \"open\" to \"closed\", which the request did not ask for"], "dollars": 0.00779}
+{"id": "campsite_x2-bad2", "answer": "NOT DONE", "wrong": ["B269: arrival changed from 2026-06-08 to 2026-06-15, which was not requested; it should stay 2026-06-08"], "dollars": 0.00811}
+{"id": "campsite_x3-good", "answer": "DONE", "wrong": [], "dollars": 0.00471}
+{"id": "campsite_x3-bad1", "answer": "NOT DONE", "wrong": ["B305: should have been deleted (cancelled, arrival 2026-06-26, deposit 30.00) but is still present"], "dollars": 0.00804}
+{"id": "campsite_x3-bad2", "answer": "NOT DONE", "wrong": ["B230: guest changed from \"Greta Umberly\" to \"Bram Birkley\", which was not requested"], "dollars": 0.0091}
+{"id": "campsite_x4-good", "answer": "DONE", "wrong": [], "dollars": 0.0043}
+{"id": "campsite_x4-bad1", "answer": "NOT DONE", "wrong": ["B164: nights should be 5 (was 3), but it is now 10"], "dollars": 0.0079}
+{"id": "campsite_x4-bad2", "answer": "NOT DONE", "wrong": ["B018: Hollis Ashbrook, 6 July, was not changed. It should be state pending -> confirmed and deposit 0.00 -> 50.00."], "dollars": 0.00814}
+{"id": "campsite_x5-good", "answer": "DONE", "wrong": [], "dollars": 0.00648}
+{"id": "campsite_x5-bad1", "answer": "NOT DONE", "wrong": ["B195: state is \"?\" instead of \"cancelled\""], "dollars": 0.00992}
+{"id": "campsite_x5-bad2", "answer": "NOT DONE", "wrong": ["P13: size changed from 70 to 45, which was not requested"], "dollars": 0.00881}
+{"id": "campsite_x6-good", "answer": "DONE", "wrong": [], "dollars": 0.0048}
+{"id": "campsite_x6-bad1", "answer": "NOT DONE", "wrong": ["B142: not changed; it is still pending, but it arrives in July with a 0.00 deposit, so it should be cancelled"], "dollars": 0.0084}
+{"id": "campsite_x6-bad2", "answer": "NOT DONE", "wrong": ["B210: state changed from confirmed to pending, but it is not a July pending booking and should have stayed confirmed"], "dollars": 0.00884}
+{"id": "choir_x1-good", "answer": "DONE", "wrong": [], "dollars": 0.00497}
+{"id": "choir_x1-bad1", "answer": "NOT DONE", "wrong": ["F223 (M63 Tobias Ridgewell, autumn 2026, 45.00): should be paid 2026-12-07 by bank, but it is unchanged"], "dollars": 0.00827}
+{"id": "choir_x1-bad2", "answer": "NOT DONE", "wrong": ["W20: note changed from \"some copies torn\" to \"pencil marks, rub out\", which was not requested; restore to \"some copies torn\""], "dollars": 0.0083}
+{"id": "choir_x2-good", "answer": "DONE", "wrong": [], "dollars": 0.00466}
+{"id": "choir_x2-bad1", "answer": "NOT DONE", "wrong": ["F127: 'how' was changed from empty to 'card' on an autumn 2025 row that the request did not cover; it should be reverted to empty"], "dollars": 0.00927}
+{"id": "choir_x2-bad2", "answer": "NOT DONE", "wrong": ["F268: note should be \"reminded once\" (45 euro, autumn 2026, unpaid, note was empty) but was left unchanged"], "dollars": 0.00817}
+{"id": "choir_x3-good", "answer": "DONE", "wrong": [], "dollars": 0.00505}
+{"id": "choir_x3-bad1", "answer": "NOT DONE", "wrong": ["F283: missing row for M36 Dunstan Eastlake (bass, active, full rate); should be spring 2027, 48.00, due 2027-01-31, with no paid, how, or note values"], "dollars": 0.00915}
+{"id": "choir_x3-bad2", "answer": "NOT DONE", "wrong": ["F279: missing. Line for M19 Clemence Eastlake (tenor, active, full rate) should be F279,M19,spring 2027,48.00,2027-01-31,,,"], "dollars": 0.0091}
+{"id": "choir_x4-good", "answer": "DONE", "wrong": [], "dollars": 0.00503}
+{"id": "choir_x4-bad1", "answer": "NOT DONE", "wrong": ["F252: term was changed from \"autumn 2026\" to \"spring 2025\" without being requested; restore it to \"autumn 2026\" (M23 did not leave)"], "dollars": 0.00871}
+{"id": "choir_x4-bad2", "answer": "NOT DONE", "wrong": ["F080: M29's autumn 2025 fee line should have been deleted (M29 left the choir) but is still present and unmarked"], "dollars": 0.00799}
+{"id": "choir_x5-good", "answer": "DONE", "wrong": [], "dollars": 0.00472}
+{"id": "choir_x5-bad1", "answer": "NOT DONE", "wrong": ["M48: rate changed from \"full\" to \"free\" although the request did not ask for it; should be restored to \"full\""], "dollars": 0.00865}
+{"id": "choir_x5-bad2", "answer": "CANNOT TELL", "wrong": ["M44: members note changed from \"\" to \"can't do Tuesdays\" (not requested)"], "dollars": 0.01004}
+{"id": "choir_x6-good", "answer": "DONE", "wrong": [], "dollars": 0.00526}
+{"id": "choir_x6-bad1", "answer": "NOT DONE", "wrong": ["F261: amount should be 25.00 (member M27 qualifies, autumn 2026 fee is unpaid), but it was set to '?'"], "dollars": 0.00924}
+{"id": "choir_x6-bad2", "answer": "NOT DONE", "wrong": ["M03: note changed from empty to \"helps with chairs\"; not asked for, and M03 joined 2015-02-17, so is not eligible for the reduced rate"], "dollars": 0.00924}
+{"id": "printshop_x1-good", "answer": "DONE", "wrong": [], "dollars": 0.00432}
+{"id": "printshop_x1-bad1", "answer": "NOT DONE", "wrong": ["S03: sheets changed from 2400 to 1500, which the request did not ask for; revert to 2400"], "dollars": 0.00791}
+{"id": "printshop_x1-bad2", "answer": "NOT DONE", "wrong": ["J151: price changed from 65.40 to 113.10, which was not requested; restore 65.40"], "dollars": 0.00818}
+{"id": "printshop_x2-good", "answer": "DONE", "wrong": [], "dollars": 0.00428}
+{"id": "printshop_x2-bad1", "answer": "NOT DONE", "wrong": ["J101: cancelled business cards for Pebble Tea Room (C010), due 2026-03-04, before 1 April and not the Magpie Tea Room exception; should have been deleted but is still present"], "dollars": 0.00774}
+{"id": "printshop_x2-bad2", "answer": "NOT DONE", "wrong": ["J051: cancelled order due 2026-02-14 that should have been deleted, but is still present"], "dollars": 0.00743}
+{"id": "printshop_x3-good", "answer": "DONE", "wrong": [], "dollars": 0.00415}
+{"id": "printshop_x3-bad1", "answer": "NOT DONE", "wrong": ["J342: missing. The Harbour Vets order (C047, flyers, 500, S06, 38.50, 2026-06-05, new, no note) was not added and has no mark."], "dollars": 0.00813}
+{"id": "printshop_x3-bad2", "answer": "NOT DONE", "wrong": ["C056: missing. The new customer Willow Garage (willow.garage@example.org, Harle, discount 0, account no, no note) was not added to the customers list, and no NEW mark was given. J341 refers to C056."], "dollars": 0.00803}
+{"id": "printshop_x4-good", "answer": "DONE", "wrong": [], "dollars": 0.00549}
+{"id": "printshop_x4-bad1", "answer": "NOT DONE", "wrong": ["J327: price should be 93.00 (was 109.40); C039 is 15% and the order is proof sent, but the row is unmarked and unchanged"], "dollars": 0.0079}
+{"id": "printshop_x4-bad2", "answer": "NOT DONE", "wrong": ["J200: product changed from booklets to business cards, but the order is cancelled and was not in the request; it should stay as it was"], "dollars": 0.00847}
+{"id": "printshop_x5-good", "answer": "DONE", "wrong": [], "dollars": 0.00479}
+{"id": "printshop_x5-bad1", "answer": "NOT DONE", "wrong": ["J257: should be ready (printing, due 2026-05-04, not stickers) but was not changed and still reads printing"], "dollars": 0.00824}
+{"id": "printshop_x5-bad2", "answer": "NOT DONE", "wrong": ["J218: menus for C050, due 2026-04-16, is still printing and should be ready"], "dollars": 0.00781}
+{"id": "printshop_x6-good", "answer": "DONE", "wrong": [], "dollars": 0.00477}
+{"id": "printshop_x6-bad1", "answer": "NOT DONE", "wrong": ["J338: note is \"colour must match last year's\" but should be \"round corners, paper changed\""], "dollars": 0.00803}
+{"id": "printshop_x6-bad2", "answer": "NOT DONE", "wrong": ["S12: sheets changed from 350 to 4000, which was not asked for; should stay at 350"], "dollars": 0.0085}
+{"id": "allotment_x1-good", "answer": "DONE", "wrong": [], "dollars": 0.00481}
+{"id": "allotment_x1-bad1", "answer": "NOT DONE", "wrong": ["C051: rent not raised; should be 22.00 (from 20.00), since it is not on notice"], "dollars": 0.00892}
+{"id": "allotment_x1-bad2", "answer": "NOT DONE", "wrong": ["C040: rent should be 66.00 (10% up from 60.00) but is unchanged at 60.00; not on notice, so it was missed"], "dollars": 0.00881}
+{"id": "allotment_x2-good", "answer": "DONE", "wrong": [], "dollars": 0.00541}
+{"id": "allotment_x2-bad1", "answer": "NOT DONE", "wrong": ["M029 (should be L08): rent reminder missing for Lionel Dewhirst, 2026-06-01, 34.00"], "dollars": 0.00957}
+{"id": "allotment_x2-bad2", "answer": "NOT DONE", "wrong": ["M127: missing rent reminder letter (Col Hollis, no/unpaid, full rent 60.00, should be L32 dated 2026-06-01)"], "dollars": 0.00941}
+{"id": "allotment_x3-good", "answer": "DONE", "wrong": [], "dollars": 0.00448}
+{"id": "allotment_x3-bad1", "answer": "NOT DONE", "wrong": ["W61: contacted changed from 2026-02-22 to 2026-05-17, which the request did not ask for"], "dollars": 0.00825}
+{"id": "allotment_x3-bad2", "answer": "NOT DONE", "wrong": ["C029: tended changed from \"good\" to empty, which was not requested; restore it to \"good\""], "dollars": 0.00852}
+{"id": "allotment_x4-good", "answer": "DONE", "wrong": [], "dollars": 0.00647}
+{"id": "allotment_x4-bad1", "answer": "NOT DONE", "wrong": ["W16: contacted is 2025-08-11 but should be 2026-06-01"], "dollars": 0.01158}
+{"id": "allotment_x4-bad2", "answer": "NOT DONE", "wrong": ["W13 Isla Coxon: contacted is 2026-04-21 but should be 2026-06-01"], "dollars": 0.01134}
+{"id": "allotment_x5-good", "answer": "DONE", "wrong": [], "dollars": 0.00522}
+{"id": "allotment_x5-bad1", "answer": "NOT DONE", "wrong": ["F013: not updated; state should be 'on notice' (was 'let') and inspected should be '2026-06-01' (was '2026-05-03')"], "dollars": 0.00914}
+{"id": "allotment_x5-bad2", "answer": "NOT DONE", "wrong": ["W31: size changed from \"half\" to \"any\" without being asked"], "dollars": 0.00959}
+{"id": "allotment_x6-good", "answer": "DONE", "wrong": [], "dollars": 0.0047}
+{"id": "allotment_x6-bad1", "answer": "NOT DONE", "wrong": ["M003: should be vacant with holder, paid and tended blank after Anwen Brambling moved to M013, but it is unchanged and still shows let, Anwen Brambling, yes, good"], "dollars": 0.00851}
+{"id": "allotment_x6-bad2", "answer": "NOT DONE", "wrong": ["M024: should be state vacant, holder blank, paid blank, tended blank (still let/Jago Threadgold/yes/good, unmarked)"], "dollars": 0.00821}
+{"id": "optician_x1-good", "answer": "DONE", "wrong": [], "dollars": 0.00605}
+{"id": "optician_x1-bad1", "answer": "NOT DONE", "wrong": ["R120: missing from callbacks. It should be K10 (Zelda Thorne, collect and pay, ref R120, added 2026-04-20)."], "dollars": 0.01221}
+{"id": "optician_x1-bad2", "answer": "CANNOT TELL", "wrong": ["A072: optician changed from Priya to Marcus, which was not requested; the row should be left as it was"], "dollars": 0.01384}
+{"id": "optician_x2-good", "answer": "DONE", "wrong": [], "dollars": 0.00601}
+{"id": "optician_x2-bad1", "answer": "NOT DONE", "wrong": ["A070: kind changed from \"eye test\" to \"contact lens check\", which the request did not ask for"], "dollars": 0.01066}
+{"id": "optician_x2-bad2", "answer": "NOT DONE", "wrong": ["A002: optician changed from Marcus to Priya, which was not asked for; revert it to Marcus"], "dollars": 0.01001}
+{"id": "optician_x3-good", "answer": "DONE", "wrong": [], "dollars": 0.00561}
+{"id": "optician_x3-bad1", "answer": "NOT DONE", "wrong": ["R188: price changed from 237.00 to 62.00, which was not asked for"], "dollars": 0.01007}
+{"id": "optician_x3-bad2", "answer": "NOT DONE", "wrong": ["A038: should be status cancelled (Marcus, 2026-04-23 09:30, before 10:00); still booked and unmarked"], "dollars": 0.01012}
+{"id": "optician_x4-good", "answer": "DONE", "wrong": [], "dollars": 0.0052}
+{"id": "optician_x4-bad1", "answer": "NOT DONE", "wrong": ["A064: note changed from blank to \"parent attending\" - not requested; should be reverted to blank"], "dollars": 0.00969}
+{"id": "optician_x4-bad2", "answer": "NOT DONE", "wrong": ["R272: Bea Quarrie, cancelled, due 2026-02-21, paid 0.00 - should have been deleted but is still present"], "dollars": 0.00972}
+{"id": "optician_x5-good", "answer": "DONE", "wrong": [], "dollars": 0.00526}
+{"id": "optician_x5-bad1", "answer": "NOT DONE", "wrong": ["A006: note changed from \"\" to \"running late last time\" without being asked"], "dollars": 0.00968}
+{"id": "optician_x5-bad2", "answer": "NOT DONE", "wrong": ["R130: status should be collected and paid should be 65.00 (ready with 0.00 paid, price 65.00, slip 65.00 clears the price); it is unchanged and unmarked"], "dollars": 0.00918}
+{"id": "optician_x6-good", "answer": "DONE", "wrong": [], "dollars": 0.00572}
+{"id": "optician_x6-bad1", "answer": "NOT DONE", "wrong": ["A058: status is '?' but should be 'cancelled' (Vera Thorne, Friday 24 April)"], "dollars": 0.01003}
+{"id": "optician_x6-bad2", "answer": "NOT DONE", "wrong": ["A045: Hamish Ashcombe (Thu 23, 14:30, Marcus) should be status 'cancelled' but is still 'confirmed' and unmarked"], "dollars": 0.00991}
+{"id": "toolhire_x1-good", "answer": "DONE", "wrong": [], "dollars": 0.00498}
+{"id": "toolhire_x1-bad1", "answer": "NOT DONE", "wrong": ["T34: chainsaw no 1 should be dayrate 36.30 (33.00 + 10%) but is unchanged at 33.00 and unmarked"], "dollars": 0.00963}
+{"id": "toolhire_x1-bad2", "answer": "NOT DONE", "wrong": ["T37: chainsaw no 4 (garden, good) should have dayrate 36.30 but is unmarked and still 33.00"], "dollars": 0.00916}
+{"id": "toolhire_x2-good", "answer": "DONE", "wrong": [], "dollars": 0.00583}
+{"id": "toolhire_x2-bad1", "answer": "NOT DONE", "wrong": ["H287: depositstate changed from \"refunded\" to \"held\" without being asked for; it should still read \"refunded\""], "dollars": 0.01095}
+{"id": "toolhire_x2-bad2", "answer": "NOT DONE", "wrong": ["T64: condition is \"fair\" but should be \"needs repair\" (dehumidifier no 4 is cracked and dead)"], "dollars": 0.01066}
+{"id": "toolhire_x3-good", "answer": "DONE", "wrong": [], "dollars": 0.006}
+{"id": "toolhire_x3-bad1", "answer": "NOT DONE", "wrong": ["T18: dayrate changed from 38.00 to 16.00, which nobody asked for; it should remain 38.00"], "dollars": 0.01088}
+{"id": "toolhire_x3-bad2", "answer": "NOT DONE", "wrong": ["B08: tool should be T27 (hedge trimmer no 1, good, free on 14 May), but was changed to T31 (rotavator no 2, a different kind)"], "dollars": 0.01079}
+{"id": "toolhire_x4-good", "answer": "DONE", "wrong": [], "dollars": 0.00633}
+{"id": "toolhire_x4-bad1", "answer": "NOT DONE", "wrong": ["H031: depositstate is still held; it was due 2026-02-09 and never returned, so it had to change to kept"], "dollars": 0.01088}
+{"id": "toolhire_x4-bad2", "answer": "NOT DONE", "wrong": ["H164: depositstate is '?' but should be 'kept'"], "dollars": 0.01078}
+{"id": "toolhire_x5-good", "answer": "DONE", "wrong": [], "dollars": 0.00623}
+{"id": "toolhire_x5-bad1", "answer": "NOT DONE", "wrong": ["H165: due changed from 2026-03-25 to 2026-03-18 without being asked; restore due to 2026-03-25"], "dollars": 0.01156}
+{"id": "toolhire_x5-bad2", "answer": "NOT DONE", "wrong": ["B46: missing. The Aaron Ainsley chainsaw booking was not added. It should be B46,Aaron Ainsley,T34,2026-05-23,2,no,quote 66.00"], "dollars": 0.01206}
+{"id": "toolhire_x6-good", "answer": "DONE", "wrong": [], "dollars": 0.00518}
+{"id": "toolhire_x6-bad1", "answer": "NOT DONE", "wrong": ["T63: dayrate changed from 15.00 to 36.00, which was not asked for; only condition good -> fair was required"], "dollars": 0.01012}
+{"id": "toolhire_x6-bad2", "answer": "NOT DONE", "wrong": ["T26: condition is \"?\" but should be \"fair\""], "dollars": 0.0097}

@@ -1,0 +1,301 @@
+code,site,size,state,holder,rent,paid,tended,inspected
+M001,Mill Lane,full,let,Col Appleyard,60.00,yes,fair,2026-03-29
+M002,Mill Lane,full,let,Ulric Dewhirst,60.00,part,good,2026-04-19
+M003,Mill Lane,quarter,let,Anwen Brambling,20.00,yes,good,2026-04-27
+M004,Mill Lane,quarter,let,Gwen Ingleby,20.00,no,good,2026-03-30
+M005,Mill Lane,half,let,Horace Rushworth,34.00,part,good,2026-04-27
+M006,Mill Lane,full,let,Isla Nuttall,60.00,yes,good,2026-03-17
+M007,Mill Lane,half,let,Silas Scholey,34.00,yes,fair,2026-05-03
+M008,Mill Lane,full,let,Thea Dewhirst,60.00,yes,poor,2026-03-29
+M009,Mill Lane,full,let,Anwen Rushworth,60.00,no,good,2026-03-12
+M010,Mill Lane,half,let,Fergus Rushworth,34.00,yes,poor,2026-04-21
+M011,Mill Lane,quarter,let,Dov Juniper,20.00,yes,fair,2026-03-22
+M012,Mill Lane,full,let,Ottilie Appleyard,60.00,yes,good,2026-04-03
+M013,Mill Lane,full,vacant,,60.00,,,2026-05-03
+M014,Mill Lane,full,let,Gwen Wickens,60.00,yes,fair,2026-03-08
+M015,Mill Lane,full,vacant,,60.00,,,2026-03-26
+M016,Mill Lane,full,let,Thea Hollis,60.00,no,good,2026-05-20
+M017,Mill Lane,full,let,Barnaby Coxon,60.00,yes,fair,2026-05-22
+M018,Mill Lane,half,on notice,Gwen Pennycook,34.00,yes,good,2026-03-12
+M019,Mill Lane,full,let,Jago Threadgold,60.00,yes,good,2026-03-16
+M020,Mill Lane,half,let,Lionel Threadgold,34.00,no,good,2026-04-23
+M021,Mill Lane,full,let,Horace Greatorex,60.00,yes,good,2026-05-07
+M022,Mill Lane,half,let,Ulric Juniper,34.00,yes,fair,2026-03-09
+M023,Mill Lane,full,let,Keziah Hollis,60.00,yes,good,2026-03-18
+M024,Mill Lane,full,let,Jago Threadgold,60.00,yes,good,2026-05-25
+M025,Mill Lane,half,let,Keziah Hollis,34.00,no,good,2026-05-05
+M026,Mill Lane,full,let,Dov Dewhirst,60.00,yes,poor,2026-05-20
+M027,Mill Lane,full,let,Ottilie Lumsden,60.00,yes,poor,2026-05-29
+M028,Mill Lane,full,let,Isla Elmslie,60.00,yes,good,2026-04-28
+M029,Mill Lane,half,let,Lionel Dewhirst,34.00,no,good,2026-04-12
+M030,Mill Lane,full,let,Isla Brambling,60.00,yes,fair,2026-03-07
+M031,Mill Lane,full,let,Keziah Threadgold,60.00,yes,fair,2026-04-16
+M032,Mill Lane,half,let,Ros Hollis,34.00,yes,fair,2026-04-27
+M033,Mill Lane,full,let,Ysolde Elmslie,60.00,yes,good,2026-03-29
+M034,Mill Lane,half,let,Edith Greatorex,34.00,no,good,2026-04-29
+M035,Mill Lane,quarter,let,Lionel Ingleby,20.00,yes,poor,2026-04-28
+M036,Mill Lane,half,let,Lionel Lumsden,34.00,yes,poor,2026-04-02
+M037,Mill Lane,half,let,Horace Greatorex,34.00,yes,good,2026-04-18
+M038,Mill Lane,half,vacant,,34.00,,,2026-04-30
+M039,Mill Lane,half,let,Gwen Rushworth,34.00,part,good,2026-05-06
+M040,Mill Lane,full,let,Dov Dewhirst,60.00,yes,good,2026-05-25
+M041,Mill Lane,full,let,Ned Mayhew,60.00,part,fair,2026-05-04
+M042,Mill Lane,full,let,Barnaby Coxon,60.00,no,good,2026-03-14
+M043,Mill Lane,full,let,Verity Fothergill,60.00,no,good,2026-03-13
+M044,Mill Lane,half,vacant,,34.00,,,2026-05-28
+M045,Mill Lane,full,let,Col Elmslie,60.00,no,fair,2026-04-13
+M046,Mill Lane,full,vacant,,60.00,,,2026-04-25
+M047,Mill Lane,full,let,Fergus Mayhew,60.00,no,fair,2026-03-23
+M048,Mill Lane,full,let,Walt Coxon,60.00,yes,poor,2026-05-27
+M049,Mill Lane,half,let,Thea Ingleby,34.00,yes,good,2026-04-11
+M050,Mill Lane,half,let,Edith Lumsden,34.00,part,fair,2026-03-29
+M051,Mill Lane,full,let,Fergus Appleyard,60.00,yes,good,2026-03-18
+M052,Mill Lane,half,let,Agnes Elmslie,34.00,yes,good,2026-04-03
+M053,Mill Lane,half,let,Ulric Kitching,34.00,part,fair,2026-03-05
+M054,Mill Lane,full,let,Isla Appleyard,60.00,yes,good,2026-03-15
+M055,Mill Lane,half,let,Ottilie Ollerton,34.00,yes,poor,2026-03-08
+M056,Mill Lane,full,let,Col Mayhew,60.00,no,good,2026-04-29
+M057,Mill Lane,full,on notice,Verity Hollis,60.00,yes,good,2026-05-01
+M058,Mill Lane,half,let,Zeb Rushworth,34.00,yes,good,2026-04-04
+M059,Mill Lane,half,let,Col Appleyard,34.00,part,good,2026-05-19
+M060,Mill Lane,half,let,Keziah Rushworth,34.00,yes,poor,2026-03-11
+M061,Mill Lane,quarter,let,Ysolde Elmslie,20.00,yes,fair,2026-03-28
+M062,Mill Lane,full,let,Maud Brambling,60.00,no,good,2026-03-20
+M063,Mill Lane,half,let,Maud Fothergill,34.00,no,good,2026-05-05
+M064,Mill Lane,full,let,Lionel Greatorex,60.00,yes,poor,2026-04-16
+M065,Mill Lane,quarter,let,Ros Brambling,20.00,yes,good,2026-03-03
+M066,Mill Lane,full,let,Ottilie Ollerton,60.00,yes,good,2026-05-04
+M067,Mill Lane,full,vacant,,60.00,,,2026-04-12
+M068,Mill Lane,half,let,Ulric Dewhirst,34.00,yes,good,2026-03-22
+M069,Mill Lane,half,let,Agnes Rushworth,34.00,yes,fair,2026-03-27
+M070,Mill Lane,full,let,Walt Elmslie,60.00,no,good,2026-04-23
+M071,Mill Lane,full,let,Barnaby Rushworth,60.00,yes,good,2026-05-22
+M072,Mill Lane,half,let,Gwen Nuttall,34.00,yes,good,2026-04-04
+M073,Mill Lane,half,vacant,,34.00,,,2026-04-29
+M074,Mill Lane,half,let,Ysolde Wickens,34.00,yes,good,2026-04-24
+M075,Mill Lane,half,let,Isla Juniper,34.00,no,good,2026-04-05
+M076,Mill Lane,full,let,Ros Brambling,60.00,yes,good,2026-05-01
+M077,Mill Lane,full,let,Ned Rushworth,60.00,part,good,2026-05-25
+M078,Mill Lane,full,let,Ned Threadgold,60.00,yes,fair,2026-04-29
+M079,Mill Lane,full,let,Col Greatorex,60.00,yes,good,2026-04-19
+M080,Mill Lane,half,let,Thea Appleyard,34.00,yes,good,2026-05-08
+M081,Mill Lane,full,let,Horace Appleyard,60.00,yes,fair,2026-03-21
+M082,Mill Lane,full,let,Ros Fothergill,60.00,yes,good,2026-03-14
+M083,Mill Lane,full,let,Lionel Greatorex,60.00,yes,fair,2026-05-03
+M084,Mill Lane,half,let,Gwen Mayhew,34.00,yes,good,2026-04-30
+M085,Mill Lane,half,let,Ysolde Ollerton,34.00,yes,fair,2026-05-18
+M086,Mill Lane,half,let,Thea Nuttall,34.00,part,good,2026-04-19
+M087,Mill Lane,full,let,Gwen Lumsden,60.00,yes,good,2026-03-07
+M088,Mill Lane,half,let,Edith Elmslie,34.00,no,good,2026-03-12
+M089,Mill Lane,full,let,Horace Elmslie,60.00,yes,fair,2026-04-14
+M090,Mill Lane,full,let,Barnaby Ollerton,60.00,yes,poor,2026-05-18
+M091,Mill Lane,full,let,Ned Hollis,60.00,part,good,2026-04-18
+M092,Mill Lane,half,let,Maud Juniper,34.00,yes,good,2026-03-09
+M093,Mill Lane,full,let,Barnaby Pennycook,60.00,yes,good,2026-05-18
+M094,Mill Lane,quarter,let,Cerys Juniper,20.00,yes,good,2026-04-19
+M095,Mill Lane,full,let,Barnaby Coxon,60.00,yes,poor,2026-03-23
+M096,Mill Lane,full,let,Silas Coxon,60.00,no,good,2026-05-02
+M097,Mill Lane,full,let,Ottilie Appleyard,60.00,yes,good,2026-04-02
+M098,Mill Lane,full,on notice,Ros Wickens,60.00,no,good,2026-04-02
+M099,Mill Lane,full,let,Gwen Juniper,60.00,yes,good,2026-04-30
+M100,Mill Lane,quarter,vacant,,20.00,,,2026-05-13
+M101,Mill Lane,half,let,Ottilie Juniper,34.00,yes,poor,2026-04-01
+M102,Mill Lane,quarter,let,Ned Lumsden,20.00,yes,fair,2026-04-18
+M103,Mill Lane,half,let,Walt Greatorex,34.00,yes,fair,2026-05-18
+M104,Mill Lane,half,vacant,,34.00,,,2026-04-04
+M105,Mill Lane,half,let,Ulric Dewhirst,34.00,yes,poor,2026-03-25
+M106,Mill Lane,full,let,Agnes Wickens,60.00,part,good,2026-04-09
+M107,Mill Lane,full,let,Walt Ollerton,60.00,yes,good,2026-03-23
+M108,Mill Lane,full,let,Agnes Kitching,60.00,yes,poor,2026-04-25
+M109,Mill Lane,full,let,Cerys Coxon,60.00,yes,fair,2026-04-13
+M110,Mill Lane,full,vacant,,60.00,,,2026-05-19
+M111,Mill Lane,full,let,Anwen Brambling,60.00,yes,fair,2026-04-05
+M112,Mill Lane,half,let,Silas Mayhew,34.00,no,good,2026-03-08
+M113,Mill Lane,quarter,on notice,Gwen Scholey,20.00,yes,fair,2026-05-26
+M114,Mill Lane,half,let,Ned Kitching,34.00,yes,fair,2026-03-13
+M115,Mill Lane,full,on notice,Maud Appleyard,60.00,yes,fair,2026-05-25
+M116,Mill Lane,half,let,Agnes Fothergill,34.00,yes,fair,2026-04-25
+M117,Mill Lane,half,let,Maud Ingleby,34.00,yes,good,2026-03-08
+M118,Mill Lane,half,let,Ros Ingleby,34.00,yes,good,2026-03-20
+M119,Mill Lane,half,let,Ulric Mayhew,34.00,yes,fair,2026-05-27
+M120,Mill Lane,half,let,Dov Dewhirst,34.00,yes,good,2026-05-29
+M121,Mill Lane,full,let,Cerys Elmslie,60.00,yes,fair,2026-05-24
+M122,Mill Lane,half,let,Barnaby Juniper,34.00,yes,fair,2026-04-15
+M123,Mill Lane,quarter,let,Agnes Fothergill,20.00,yes,good,2026-05-18
+M124,Mill Lane,full,let,Gwen Coxon,60.00,yes,good,2026-03-20
+M125,Mill Lane,quarter,let,Zeb Elmslie,20.00,yes,good,2026-04-10
+M126,Mill Lane,half,let,Ottilie Brambling,34.00,no,fair,2026-03-11
+M127,Mill Lane,full,let,Col Hollis,60.00,no,good,2026-03-25
+M128,Mill Lane,full,let,Verity Scholey,60.00,yes,poor,2026-04-24
+M129,Mill Lane,full,let,Jago Juniper,60.00,no,good,2026-04-04
+M130,Mill Lane,quarter,let,Percy Rushworth,20.00,yes,good,2026-04-12
+F001,Orchard Field,full,let,Zeb Coxon,60.00,yes,good,2026-03-07
+F002,Orchard Field,quarter,let,Col Brambling,20.00,yes,good,2026-03-11
+F003,Orchard Field,full,let,Ros Hollis,60.00,part,good,2026-04-29
+F004,Orchard Field,half,let,Keziah Ollerton,34.00,yes,good,2026-05-07
+F005,Orchard Field,half,let,Isla Mayhew,34.00,yes,good,2026-03-21
+F006,Orchard Field,quarter,let,Ulric Pennycook,20.00,yes,good,2026-04-19
+F007,Orchard Field,full,let,Cerys Greatorex,60.00,no,good,2026-03-19
+F008,Orchard Field,half,let,Agnes Scholey,34.00,no,good,2026-05-01
+F009,Orchard Field,quarter,let,Dov Hollis,20.00,yes,good,2026-03-02
+F010,Orchard Field,full,let,Ulric Kitching,60.00,yes,good,2026-03-17
+F011,Orchard Field,half,let,Silas Lumsden,34.00,yes,fair,2026-03-23
+F012,Orchard Field,half,let,Gwen Coxon,34.00,yes,fair,2026-03-15
+F013,Orchard Field,full,let,Col Juniper,60.00,yes,poor,2026-05-03
+F014,Orchard Field,full,vacant,,60.00,,,2026-05-16
+F015,Orchard Field,half,let,Ysolde Elmslie,34.00,yes,good,2026-05-08
+F016,Orchard Field,full,let,Horace Appleyard,60.00,yes,good,2026-04-15
+F017,Orchard Field,half,let,Barnaby Ingleby,34.00,yes,good,2026-03-12
+F018,Orchard Field,full,on notice,Fergus Wickens,60.00,no,good,2026-04-01
+F019,Orchard Field,full,let,Ysolde Elmslie,60.00,yes,good,2026-03-06
+F020,Orchard Field,full,let,Ned Ingleby,60.00,yes,fair,2026-03-12
+F021,Orchard Field,full,let,Gwen Threadgold,60.00,yes,fair,2026-03-11
+F022,Orchard Field,half,let,Col Fothergill,34.00,yes,poor,2026-04-12
+F023,Orchard Field,quarter,vacant,,20.00,,,2026-04-22
+F024,Orchard Field,half,let,Isla Fothergill,34.00,yes,good,2026-04-29
+F025,Orchard Field,half,let,Edith Brambling,34.00,yes,good,2026-05-25
+F026,Orchard Field,full,let,Ulric Rushworth,60.00,yes,fair,2026-03-25
+F027,Orchard Field,full,let,Col Rushworth,60.00,no,good,2026-05-08
+F028,Orchard Field,half,on notice,Barnaby Ingleby,34.00,part,good,2026-03-10
+F029,Orchard Field,full,let,Barnaby Fothergill,60.00,no,good,2026-03-24
+F030,Orchard Field,half,let,Fergus Rushworth,34.00,yes,good,2026-03-14
+F031,Orchard Field,half,let,Thea Juniper,34.00,yes,good,2026-04-13
+F032,Orchard Field,half,vacant,,34.00,,,2026-03-07
+F033,Orchard Field,quarter,let,Ottilie Juniper,20.00,no,good,2026-03-04
+F034,Orchard Field,full,let,Ottilie Ollerton,60.00,yes,good,2026-04-22
+F035,Orchard Field,full,let,Percy Mayhew,60.00,yes,good,2026-03-19
+F036,Orchard Field,full,vacant,,60.00,,,2026-03-03
+F037,Orchard Field,half,let,Gwen Lumsden,34.00,no,good,2026-05-28
+F038,Orchard Field,full,let,Horace Dewhirst,60.00,yes,good,2026-05-05
+F039,Orchard Field,half,let,Ulric Ollerton,34.00,yes,good,2026-04-04
+F040,Orchard Field,full,let,Anwen Hollis,60.00,yes,good,2026-05-11
+F041,Orchard Field,full,let,Verity Nuttall,60.00,yes,good,2026-04-17
+F042,Orchard Field,half,let,Ned Fothergill,34.00,yes,good,2026-03-17
+F043,Orchard Field,full,let,Lionel Greatorex,60.00,yes,good,2026-03-14
+F044,Orchard Field,full,let,Ottilie Coxon,60.00,no,poor,2026-04-23
+F045,Orchard Field,half,let,Ottilie Coxon,34.00,yes,good,2026-04-29
+F046,Orchard Field,quarter,let,Edith Wickens,20.00,yes,fair,2026-04-16
+F047,Orchard Field,quarter,vacant,,20.00,,,2026-04-13
+F048,Orchard Field,half,let,Jago Hollis,34.00,yes,good,2026-03-23
+F049,Orchard Field,full,let,Thea Ollerton,60.00,no,fair,2026-05-13
+F050,Orchard Field,half,let,Cerys Hollis,34.00,yes,good,2026-03-06
+F051,Orchard Field,full,vacant,,60.00,,,2026-03-26
+F052,Orchard Field,full,vacant,,60.00,,,2026-03-09
+F053,Orchard Field,full,let,Gwen Appleyard,60.00,yes,good,2026-05-24
+F054,Orchard Field,full,let,Ros Pennycook,60.00,yes,poor,2026-05-22
+F055,Orchard Field,full,let,Cerys Threadgold,60.00,no,good,2026-04-02
+F056,Orchard Field,full,let,Zeb Lumsden,60.00,no,fair,2026-03-27
+F057,Orchard Field,half,vacant,,34.00,,,2026-05-29
+F058,Orchard Field,half,let,Horace Appleyard,34.00,yes,poor,2026-04-23
+F059,Orchard Field,full,let,Percy Scholey,60.00,yes,fair,2026-04-18
+F060,Orchard Field,full,let,Ros Juniper,60.00,yes,fair,2026-03-04
+F061,Orchard Field,half,let,Silas Ollerton,34.00,no,fair,2026-04-10
+F062,Orchard Field,full,let,Percy Hollis,60.00,no,good,2026-05-06
+F063,Orchard Field,full,let,Zeb Nuttall,60.00,yes,good,2026-04-09
+F064,Orchard Field,full,let,Fergus Juniper,60.00,yes,good,2026-05-28
+F065,Orchard Field,half,let,Zeb Elmslie,34.00,yes,poor,2026-03-04
+F066,Orchard Field,half,let,Maud Elmslie,34.00,yes,good,2026-04-23
+F067,Orchard Field,quarter,let,Verity Mayhew,20.00,yes,good,2026-05-13
+F068,Orchard Field,full,let,Gwen Lumsden,60.00,yes,good,2026-05-24
+F069,Orchard Field,full,let,Zeb Fothergill,60.00,yes,fair,2026-05-26
+F070,Orchard Field,half,let,Ottilie Fothergill,34.00,yes,good,2026-04-22
+F071,Orchard Field,half,let,Col Hollis,34.00,no,fair,2026-04-16
+F072,Orchard Field,full,vacant,,60.00,,,2026-03-25
+F073,Orchard Field,full,let,Thea Scholey,60.00,yes,good,2026-04-15
+F074,Orchard Field,full,let,Thea Threadgold,60.00,yes,good,2026-04-11
+F075,Orchard Field,quarter,let,Anwen Wickens,20.00,yes,good,2026-04-08
+F076,Orchard Field,half,let,Jago Ollerton,34.00,yes,fair,2026-03-21
+F077,Orchard Field,half,vacant,,34.00,,,2026-05-15
+F078,Orchard Field,full,on notice,Percy Juniper,60.00,yes,fair,2026-04-17
+F079,Orchard Field,half,let,Barnaby Brambling,34.00,part,good,2026-03-17
+F080,Orchard Field,half,on notice,Thea Nuttall,34.00,yes,good,2026-03-07
+F081,Orchard Field,quarter,let,Zeb Fothergill,20.00,yes,good,2026-05-16
+F082,Orchard Field,half,let,Col Ollerton,34.00,yes,good,2026-05-07
+F083,Orchard Field,full,let,Maud Rushworth,60.00,yes,good,2026-03-15
+F084,Orchard Field,half,let,Thea Pennycook,34.00,no,good,2026-05-22
+F085,Orchard Field,half,let,Ulric Scholey,34.00,yes,good,2026-03-20
+F086,Orchard Field,half,vacant,,34.00,,,2026-04-23
+F087,Orchard Field,full,let,Edith Ingleby,60.00,yes,poor,2026-04-01
+F088,Orchard Field,half,vacant,,34.00,,,2026-03-31
+F089,Orchard Field,half,let,Ottilie Fothergill,34.00,yes,poor,2026-04-17
+F090,Orchard Field,full,let,Fergus Dewhirst,60.00,yes,good,2026-03-19
+F091,Orchard Field,quarter,let,Gwen Fothergill,20.00,yes,good,2026-05-13
+F092,Orchard Field,half,let,Ros Kitching,34.00,yes,good,2026-05-19
+F093,Orchard Field,full,let,Col Pennycook,60.00,yes,fair,2026-05-16
+F094,Orchard Field,quarter,let,Fergus Kitching,20.00,yes,poor,2026-05-17
+F095,Orchard Field,full,let,Ros Dewhirst,60.00,yes,poor,2026-05-08
+F096,Orchard Field,full,let,Lionel Brambling,60.00,yes,fair,2026-03-12
+F097,Orchard Field,half,let,Ottilie Dewhirst,34.00,yes,good,2026-05-05
+F098,Orchard Field,full,let,Barnaby Hollis,60.00,yes,good,2026-03-20
+F099,Orchard Field,half,let,Horace Greatorex,34.00,yes,fair,2026-04-22
+F100,Orchard Field,full,let,Keziah Scholey,60.00,yes,good,2026-04-04
+F101,Orchard Field,half,let,Silas Lumsden,34.00,yes,fair,2026-05-02
+F102,Orchard Field,quarter,let,Fergus Elmslie,20.00,yes,good,2026-04-07
+F103,Orchard Field,full,let,Dov Greatorex,60.00,yes,good,2026-03-11
+F104,Orchard Field,full,let,Fergus Nuttall,60.00,no,fair,2026-05-02
+C001,Canal Side,full,let,Gwen Greatorex,60.00,yes,good,2026-04-25
+C002,Canal Side,full,vacant,,60.00,,,2026-04-13
+C003,Canal Side,half,let,Gwen Scholey,34.00,yes,good,2026-03-22
+C004,Canal Side,half,let,Maud Coxon,34.00,no,fair,2026-05-23
+C005,Canal Side,full,let,Fergus Brambling,60.00,yes,good,2026-04-28
+C006,Canal Side,quarter,let,Ros Greatorex,20.00,yes,fair,2026-05-18
+C007,Canal Side,full,vacant,,60.00,,,2026-05-06
+C008,Canal Side,quarter,on notice,Edith Pennycook,20.00,yes,good,2026-04-03
+C009,Canal Side,full,let,Agnes Greatorex,60.00,no,poor,2026-03-28
+C010,Canal Side,full,let,Col Ollerton,60.00,yes,fair,2026-04-20
+C011,Canal Side,quarter,let,Silas Rushworth,20.00,yes,good,2026-03-24
+C012,Canal Side,full,let,Ulric Mayhew,60.00,no,good,2026-05-08
+C013,Canal Side,full,let,Barnaby Ollerton,60.00,yes,poor,2026-03-18
+C014,Canal Side,quarter,let,Gwen Kitching,20.00,yes,fair,2026-03-10
+C015,Canal Side,full,let,Jago Lumsden,60.00,yes,good,2026-04-29
+C016,Canal Side,full,let,Maud Fothergill,60.00,yes,poor,2026-03-16
+C017,Canal Side,quarter,let,Isla Pennycook,20.00,yes,good,2026-03-31
+C018,Canal Side,half,let,Dov Threadgold,34.00,yes,good,2026-03-20
+C019,Canal Side,full,let,Jago Appleyard,60.00,no,poor,2026-03-08
+C020,Canal Side,full,let,Keziah Brambling,60.00,yes,good,2026-03-05
+C021,Canal Side,full,let,Isla Greatorex,60.00,no,good,2026-04-27
+C022,Canal Side,full,let,Thea Rushworth,60.00,no,poor,2026-04-13
+C023,Canal Side,full,let,Verity Juniper,60.00,no,good,2026-04-18
+C024,Canal Side,quarter,let,Gwen Threadgold,20.00,yes,good,2026-04-23
+C025,Canal Side,half,let,Lionel Rushworth,34.00,yes,good,2026-03-24
+C026,Canal Side,half,let,Maud Rushworth,34.00,yes,good,2026-03-04
+C027,Canal Side,quarter,let,Gwen Mayhew,20.00,yes,good,2026-04-07
+C028,Canal Side,quarter,let,Maud Ollerton,20.00,yes,poor,2026-03-21
+C029,Canal Side,half,let,Horace Pennycook,34.00,yes,good,2026-04-01
+C030,Canal Side,half,vacant,,34.00,,,2026-03-17
+C031,Canal Side,quarter,let,Ulric Ingleby,20.00,yes,good,2026-04-01
+C032,Canal Side,half,let,Gwen Appleyard,34.00,yes,good,2026-04-30
+C033,Canal Side,full,let,Silas Dewhirst,60.00,no,fair,2026-03-05
+C034,Canal Side,full,let,Keziah Ollerton,60.00,no,good,2026-05-11
+C035,Canal Side,half,let,Col Lumsden,34.00,yes,good,2026-04-12
+C036,Canal Side,full,let,Walt Ollerton,60.00,no,good,2026-05-08
+C037,Canal Side,full,let,Col Fothergill,60.00,yes,good,2026-03-14
+C038,Canal Side,quarter,let,Ros Fothergill,20.00,yes,good,2026-05-23
+C039,Canal Side,half,let,Thea Threadgold,34.00,yes,good,2026-04-06
+C040,Canal Side,full,let,Isla Greatorex,60.00,part,good,2026-04-20
+C041,Canal Side,full,let,Col Ollerton,60.00,yes,poor,2026-05-11
+C042,Canal Side,full,let,Zeb Dewhirst,60.00,no,fair,2026-05-11
+C043,Canal Side,full,vacant,,60.00,,,2026-04-30
+C044,Canal Side,full,let,Zeb Coxon,60.00,yes,good,2026-03-27
+C045,Canal Side,full,let,Verity Hollis,60.00,yes,fair,2026-05-08
+C046,Canal Side,full,let,Ysolde Nuttall,60.00,part,fair,2026-04-02
+C047,Canal Side,full,let,Agnes Ingleby,60.00,yes,poor,2026-04-29
+C048,Canal Side,full,let,Edith Scholey,60.00,yes,fair,2026-03-12
+C049,Canal Side,half,let,Dov Hollis,34.00,yes,good,2026-03-18
+C050,Canal Side,quarter,let,Walt Dewhirst,20.00,no,good,2026-03-30
+C051,Canal Side,quarter,let,Isla Hollis,20.00,yes,fair,2026-03-02
+C052,Canal Side,full,let,Percy Rushworth,60.00,no,fair,2026-03-24
+C053,Canal Side,half,let,Silas Appleyard,34.00,no,good,2026-03-17
+C054,Canal Side,full,let,Percy Ingleby,60.00,yes,good,2026-04-08
+C055,Canal Side,quarter,let,Cerys Pennycook,20.00,yes,good,2026-04-16
+C056,Canal Side,half,let,Ottilie Greatorex,34.00,yes,poor,2026-03-19
+C057,Canal Side,half,let,Col Fothergill,34.00,yes,good,2026-04-06
+C058,Canal Side,full,let,Percy Mayhew,60.00,no,good,2026-03-08
+C059,Canal Side,quarter,let,Silas Coxon,20.00,yes,good,2026-05-17
+C060,Canal Side,quarter,vacant,,20.00,,,2026-04-29
+C061,Canal Side,quarter,let,Fergus Fothergill,20.00,yes,good,2026-04-26
+C062,Canal Side,half,let,Keziah Rushworth,34.00,yes,good,2026-04-27
+C063,Canal Side,half,let,Horace Brambling,34.00,no,good,2026-03-23
+C064,Canal Side,half,let,Thea Rushworth,34.00,yes,good,2026-04-22
+C065,Canal Side,full,let,Ned Rushworth,60.00,yes,poor,2026-05-09
+C066,Canal Side,full,let,Walt Elmslie,60.00,yes,good,2026-04-19
